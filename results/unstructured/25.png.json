@@ -1,0 +1,230 @@
+[
+  {
+    "type": "Image",
+    "element_id": "08328bd84da3b09b8283706a5d9307ff",
+    "text": "",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "d35026469599d6dae99914c52facab9d",
+    "text": "Quest Provider",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5c837540ab5e33cc013d9982056b6929",
+    "text": "3150 McGavock Pk, Nashville, Tennessee, 37214, US (555) 555-5555 | hello@questprovider.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "d35026469599d6dae99914c52facab9d",
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "316d1d38dd2a21d75c2affd05b62b97e",
+    "text": "RECIPIENT:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "e68ac3fa3d9b3449c42d2e58de700651",
+    "text": "John Hawk",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "2f21c8000287f717ac88c9a1545e9dae",
+    "text": "1 Titans Way",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e68ac3fa3d9b3449c42d2e58de700651",
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c32c2b955ad816cecfeec5ede69d703d",
+    "text": "Nashville, Tennessee 37213",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e68ac3fa3d9b3449c42d2e58de700651",
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "becaa9c6c666cb9e2fe2952be026eec9",
+    "text": "es ]",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e68ac3fa3d9b3449c42d2e58de700651",
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "c4fa531c127bdcc6e0d5fe9b7244071e",
+    "text": "Receipt for #4032",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "64525a1da1ebe09a3df22a171851725e",
+    "text": "Transaction Date: October 27, 2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e1af32a2b67d9d17da24d4b6c17d2d93",
+    "text": "Transaction Date:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ec4aa39330cec87bf2bc1b20a378374d",
+    "text": "October 27, 2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "e86b6f53971921f022d8dbb40a920d77",
+    "text": "PRODUCT / SERVICE DESCRIPTION Qry. COST TOTAL Property maintenance 80.00 $1,600.00 services (hourly) Yard maintenance 80.00 $1,600.00 services (hourly) One-off junk removal Clearance of bulky furniture throughout 310.00 $310.00 property. Excludes carpets, curtains, fixtures and fittings.",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>PRODUCT / SERVICE</th><th>DESCRIPTION</th><th>Qry.</th><th>COST</th><th>TAL</th></tr></thead><tbody><tr><td>Property maintenance services (hourly)</td><td></td><td></td><td>80.00</td><td>$1,600.00</td></tr><tr><td>Yard maintenance services (hourly)</td><td></td><td></td><td>80.00</td><td>$1,600.00</td></tr><tr><td>One-off junk removal</td><td>Clearance of bulky furniture throughout property. Excludes carpets, curtains, fixtures and fittings.</td><td></td><td>310.00</td><td>$310.00</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "314fdb3645e0224fd1a2d91e0ad92e5b",
+    "text": "Thanks for your business!",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "07fadd40b91aaf4ec2e8867348dd1e81",
+    "text": "Receipt for Payment",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "7468d055e52b7a30274684653840e258",
+    "text": "Subtotal $3,510.00 Tax (13%) $456.30 Total $3,966.30",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Subtotal</th><th>$3,510.00</th></tr></thead><tbody><tr><td>Tax (13%)</td><td>$456.30</td></tr><tr><td>Total</td><td>$3,966.30</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "07fadd40b91aaf4ec2e8867348dd1e81",
+      "filename": "25.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "b38c225c03ae213076513ffb3b88d66a",
+    "text": "POWERED BY \u00a9 JOBBER",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "25.png"
+    }
+  }
+]

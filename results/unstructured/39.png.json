@@ -1,0 +1,215 @@
+[
+  {
+    "type": "Title",
+    "element_id": "cf312a67f7cf6968c796cb2ddb17a231",
+    "text": "Your Company Inc.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c639792a5bd4249947712f5e28606668",
+    "text": "1234 Company St, Company Town, ST 12345",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "cf312a67f7cf6968c796cb2ddb17a231",
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "e3d058058b8f52a96b095825a96b38c1",
+    "text": "& Upload Logo",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "2b5127a6be9c7c818caaf175556024dd",
+    "text": "FOOD RECEIPT",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "d02f0fb78df346bc0961bcd390f6518a",
+    "text": "Billed To",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "d3d629b5c4e3c376f6a6b6e6148aff02",
+    "text": "Customer Name",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "d02f0fb78df346bc0961bcd390f6518a",
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "5a3dfc74b7c103f130bb6945250ef88c",
+    "text": "Receipt # 0000457 1234 Customer St, Customer Town, ST 12345 11-04-2025 Receipt date",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9a61eb4920ca69cdeabad23a58e293e3",
+    "text": "Receipt #",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d823a1f4e4d8a84347d1cd72628295d5",
+    "text": "0000457",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "1d1883f28843bbfef352498a21adc820",
+    "text": "1234 Customer St, Customer Town, ST 12345",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8c056c924a2e0ee3286fe5d6fc54636f",
+    "text": "Receipt date",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "03a5911f4a80e1bc3049040079a3a2b5",
+    "text": "11-04-2025",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "cd14f97743c354a96fa21bae63ba999d",
+    "text": "QTY Description Pri Amount 2 Grilled chicken sandwich 8.50 $17.00 1 Caesar salad 7.00 $7.00 3 Soft drinks 2.00 $6.00 1 Chocolate cake slice 5.50 $5.50 Subtotal $35.50 Sales Tax (5%) $1.78 $37.28 Total (USD)",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>QTY</th><th>Description</th><th></th><th>Unit Price</th><th>Amount</th></tr></thead><tbody><tr><td>2</td><td>Grilled chicken sandwich</td><td></td><td>8.50</td><td>$17.00</td></tr><tr><td>1</td><td>Caesar salad</td><td></td><td>7.00</td><td>$7.00</td></tr><tr><td>3</td><td>Soft drinks</td><td></td><td>2.00</td><td>$6.00</td></tr><tr><td rowspan=\"4\">1</td><td>Chocolate cake slice</td><td></td><td>5.50</td><td>$5.50</td></tr><tr><td></td><td>Subtotal</td><td></td><td>$35.50</td></tr><tr><td></td><td>Sales Tax (5%)</td><td></td><td>$1.78</td></tr><tr><td></td><td>Total (USD)</td><td></td><td>$37.28</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "f67eb34423f1091bc2ce5dba7f34e021",
+    "text": "Notes",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "67df276900f26bbf94377a7a84ada4be",
+    "text": "Thank you for your purchase! All sales are final after 30 days. Please retain this receipt for warranty or exchange purposes.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f67eb34423f1091bc2ce5dba7f34e021",
+      "filename": "39.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "310e4924c442a98abd5babdf4dfeedda",
+    "text": "For questions or support, contact us at support@example.com or (555) 987-6543.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f67eb34423f1091bc2ce5dba7f34e021",
+      "filename": "39.png"
+    }
+  }
+]

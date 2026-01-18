@@ -1,0 +1,447 @@
+[
+  {
+    "type": "Image",
+    "element_id": "4c15c3df975b7b3c27bebd1aff50d1c3",
+    "text": "XX Kamataka Bank Ltd",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "de0d5044e00dceb49892a3b6f3833092",
+    "text": "Statement Generated for the period : 29-Mar-2024 - 29-Jun-2024",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "37a11af1bc598b96989818da3185eea8",
+    "text": "A/c Number 4762500102810801 Branch Details Name CHARANA R RAO Branch Name KODIALBAIL, MANGALURU Address RACHANA, 3-52/10, NEKKILAGUDDE Branch Address POST BOX NO 708 KODIALBAIL DEREBAIL, ASHOKNAGAR POST, MANGALORE MANGALURU DEREBAIL MANGALURU 575006 KARNATAKA Phone 7795267768 Phone 0824-2229851,850 Email charanarao1992@gmail.com Email mir.kodialbail @ktkbank.com UPIID MICR 575052010 Joint Holders IFSC Code KARB0000476",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "91029b23a3c8b954394955e9d7b18c04",
+    "text": "A/c Number 4762500102810801 Name CHARANA R RAO Address RACHANA, 3-52/10, NEKKILAGUDDE DEREBAIL, ASHOKNAGAR POST, DEREBAIL MANGALURU 575006 KARNATAKA Phone 7795267768 Email charanarao1992@gmail.com UPIID Joint Holders",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "1861a0f4e373ed274203d6e107f73254",
+    "text": "Branch Details",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "610c00ea4f5193bffe8278de2afc99ae",
+    "text": "A/c Number",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1861a0f4e373ed274203d6e107f73254",
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a7d16f9092a557c8f562a89c78abf76c",
+    "text": "4762500102810801",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1861a0f4e373ed274203d6e107f73254",
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "ef56e7353553543960c13424e330da98",
+    "text": "Branch Details Branch Name KODIALBAIL, MANGALURU Branch Address POST BOX NO 708 KODIALBAIL MANGALORE MANGALURU Phone 0824-2229851,850 Email mir.kodialbail @ktkbank.com MICR 575052010 IFSC Code KARB0000476",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "0e523928b1c40f58791a0a095786c8ee",
+    "text": "CHARANA R RAO",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "79943cd7f634b26205205e1f1814de9c",
+    "text": "CHARANA R RAO RACHANA, 3-52/10, NEKKILAGUDDE DEREBAIL, ASHOKNAGAR POST, DEREBAIL MANGALURU 575006 KARNATAKA",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fe97364c8e317d17abdaac6e9bf699c9",
+    "text": "KODIALBAIL, MANGALURU",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8bbae51becffa273cf3208061d7c2d0e",
+    "text": "Branch Name",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "d8faf641320f25708b9b136c1a2db9f9",
+    "text": "Branch Name KODIALBAIL, MANGALURU Branch Address POST BOX NO 708 KODIALBAIL MANGALORE MANGALURU",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fd1b3cf89955ad06f6bf30443cb60352",
+    "text": "KODIALBAIL, MANGALURU POST BOX NO 708 KODIALBAIL MANGALORE MANGALURU",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "af28ce0eb653f82dbc7332171469ba37",
+    "text": "Name",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "09571ad176b685061a35bf30471dff27",
+    "text": "Address",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9c00b0f111235e024c6fa8d7c31be5f8",
+    "text": "Branch Address",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "099aa83bd96a571db5a555192d22adc5",
+    "text": "Phone",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "3b342abcc6e435b03e9764955d527683",
+    "text": "Phone",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "49e6fda0a6e370fc6ae4cb1275f234da",
+    "text": "0824-2229851,850",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "cb5801c0351b234774569c358a247e2a",
+    "text": "Phone 0824-2229851,850 Email mir.kodialbail @ktkbank.com MICR 575052010 IFSC Code KARB0000476",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e13c14157471c3948207579441a9fc23",
+    "text": "7795267768",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "b5b8f8702b603ba75706f6a3c1db0a35",
+    "text": "mir.kodialbail @ktkbank.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8b2842422bbd12cdc60d4f8a4874ede1",
+    "text": "Email",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "41fce838758be0f982f8c09e2c2b7320",
+    "text": "Email",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e704b9e3fcfc8807cf669b1ea810fb93",
+    "text": "charanarao1992@gmail.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "dec8355c033563be562699c948411b8d",
+    "text": "MICR",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "733056baf1bb6c15c39efdb637844553",
+    "text": "UPIID",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ba9e9211f5f0498531138cb8356b77d3",
+    "text": "575052010",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "040af565b66ecae2320e4de44b422bd3",
+    "text": "Joint Holders",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d2ac21939402cd27b01ab8a3f2ef20bd",
+    "text": "IFSC Code",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "edaf6273b5c980b5bda96574a8f7e154",
+    "text": "KARB0000476",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "3a655ca72ef82809d153f69599eacc47",
+    "text": "Date Description Chq/Ref No Withdrawals Deposits Balance Opening Balance 3,41,413.18 29-03-2024 UP1:408976349605:bhatkajal7 @okicici 817.00 3,40,596.18 (KAJAL GAJANAN 31-03-2024 UP:409181243140:paytmqr28100505 556.00 3,40,040.18 0101sidf7zog8eet@ 31-03-2024 UPI:409181382907:paytmqry85hoz40 410.00 3,39,630.18 2y@paytm(Ashirvad 31-03-2024 UPI:409181720516:paytm- 180.00 3,39,450.18 76535429@paytm(KAMAKSHI VE 01-04-2024 UP1:409294073550:q137650371 @ybl( 90.00 3,39,360.18 DAKAYA NAIK H):UP 01-04-2024 UP1:409294086298:315223700 @ybl( 43.00 3,39,317.18 K SHIVARAYA SHENO 01-04-2024 110.00 UP1:409202706417:315223700 @ybl( 3,39,207.18 K SHIVARAYA SHENO 01-04-2024 UP1:409276678548:7848821565@ibl( 18,500.00 3,20,707.18 H GOPIKA N ACHARY 01-04-2024 UPI:409207096150:srinivaskgbunk@o 400.00 3,20,307.18 kaxis(SHREENIVAS 02-04-2024 UPI:409328233403:fcbizzhzmv @free 209.00 3,20,098.18 charge(SUBWAY RM 02-04-2024 UP:409328420531:paytm- 47.00 3,20,051.18 75235747 @paytm(INFINITY B 02-04-2024 78.00 3,19,973.18 UPI1:409333031703:q998971142@ybl( PUTTASWAMY):UPI-K 03-04-2024 UP1:409420983573:g00g- 6.00 3,19,979.18 payment@okaxis(GOOGLEPAY):U",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th colspan=\"6\">J</th></tr><tr><th>Date</th><th>Description</th><th>Chg/Ref No</th><th>Withdrawals</th><th>Deposits</th><th>Balance</th></tr></thead><tbody><tr><td></td><td></td><td></td><td colspan=\"3\">Opening Balance 341,413.18</td></tr><tr><td>29-03-2024</td><td>UPI1:408976349605:bhatkajal7 @okicici (KAJAL GAJANAN</td><td></td><td colspan=\"3\">817.00 3,40,596.18</td></tr><tr><td>31-03-2024</td><td>UP1:409181243140:paytmqr28100505 0101sidf7zog8eet@</td><td></td><td>556.00</td><td></td><td>3,40,040.18</td></tr><tr><td>31-03-2024</td><td>UP:409181382907:paytmqry85hoz40 2y@paytm(Ashirvad</td><td></td><td>410.00</td><td></td><td>3,39,630.18</td></tr><tr><td>31-03-2024</td><td>UPI:409181720516:paytm- 76535429 @paytm(KAMAKSHI VE</td><td></td><td>180.00</td><td></td><td>3,39,450.18</td></tr><tr><td>01-04-2024</td><td>UPI:409294073550:q137650371 @ybl( DAKAYA NAIK H):UP</td><td></td><td>90.00</td><td></td><td>3,39,360.18</td></tr><tr><td>01-04-2024</td><td>UP1:409294086298:q315223700 @ybl( K SHIVARAYA SHENO</td><td></td><td>43.00</td><td></td><td>3,39,317.18</td></tr><tr><td>01-04-2024</td><td>UP1:409202706417:q315223700 @ybl( K SHIVARAYA SHENO</td><td></td><td>110.00</td><td></td><td>3,39,207.18</td></tr><tr><td>01-04-2024</td><td>UP1:409276678548:7848821565@ibl( H GOPIKA N ACHARY</td><td></td><td colspan=\"3\">18,500.00 3,20,707.18</td></tr><tr><td>01-04-2024</td><td>UP1:409207096150:srinivaskgbunk@o kaxis(SHREENIVAS</td><td></td><td>400.00</td><td></td><td>3,20,307.18</td></tr><tr><td>02-04-2024</td><td>UP:409328233403:fcbizzhzmv8 @free charge(SUBWAY RM</td><td></td><td>209.00</td><td></td><td>3,20,098.18</td></tr><tr><td>02-04-2024</td><td>UP1:409328420531:paytm- 75235747@paytm(INFINITY B</td><td></td><td>47.00</td><td></td><td>3,20,051.18</td></tr><tr><td>02-04-2024</td><td>UPI1:409333031703:q998971142@ybl( PUTTASWAMY):UPI-K</td><td></td><td>78.00</td><td></td><td>3,19,973.18</td></tr><tr><td>03-04-2024</td><td>UPI:409420983573:900g- payment@okaxis(GOOGLEPAY):U</td><td></td><td></td><td>6.00</td><td>3,19,979.18</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "0aa8c9b3b83dd6ccdbd654490e7dc898",
+    "text": "Page 1 of 7",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "2.png"
+    }
+  }
+]

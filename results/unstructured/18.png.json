@@ -1,0 +1,387 @@
+[
+  {
+    "type": "Title",
+    "element_id": "082889c9214e1991a1541c903901d898",
+    "text": "Account Statement",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "d0e4b4389af9396a5d7bec174239e3ae",
+    "text": "N B Bank",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "5fc215072c696cf12bb84cbfc9e31b4b",
+    "text": "BRANCH NARAYANGONJ BRANCH TELEPHONE 9560312-6 TXN FROM DATE 01-Jan-2023 TXN TO DATE 17-Dec-2023 ACCOUNT TYPE AB STUDENT ACCOUNT ACCOUNT NO 4008624987308 CURRENCY BANGLADESH TAKA PAGE 10f6",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "632e6f44a628c646e326dff202e14a1c",
+    "text": "BRANCH",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e274bcc3989c50572b33cfd0e729457b",
+    "text": "NARAYANGONJ BRANCH",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9e3d1a03a4edcfe5d5ec9fcd1e880a7f",
+    "text": "TELEPHONE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "3dc684008fa29dc40c05ce8b2edbaf0e",
+    "text": "9560312-6",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "1d5513df1678f318532b735e0b4ae300",
+    "text": "TXN FROM DATE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "6accdb93212cb056c889a4c43797f1b0",
+    "text": "01-Jan-2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e9691360e308ad974689fb6fe3d6b812",
+    "text": "TXN TO DATE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "4ef80fc9d373dc48a9c829075bd9b116",
+    "text": "17-Dec-2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a9fad1d73bce1d8c930e0e63c68a937f",
+    "text": "ACCOUNT TYPE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a5bf2f791905bb745c08a09eeed934a3",
+    "text": "AB STUDENT ACCOUNT",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ff76d03380667daa37499329fda7597c",
+    "text": "ACCOUNT NO",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ac9dffd536c4fb28ebee1b8939c282d5",
+    "text": "4008624987308",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "be847c7338fbbfec9258e3d60f269311",
+    "text": "CURRENCY",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "967c70fe8981471789a83bec6b2c445f",
+    "text": "BANGLADESH TAKA",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d298d9e704693df6ff9dda4d7b709615",
+    "text": "PAGE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d60a5c45081d93d1bd629a3faddcaf29",
+    "text": "10f6",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "6c245beeb91273f7c3f3446bef6d07f8",
+    "text": "for the Period: 01-Jan-2023 To 17-Dec-2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "82cc1fd61f57e8ed855f0cbd4c9ef0a5",
+    "text": "Date:17-Dec-2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "1ea940048b66d6ddc95b0bcc5e97e999",
+    "text": "AXIS BANK",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "0af8777e7b56b963efffb0db2c35d423",
+    "text": "T PHR00803418641",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "9d69606679bb02c2d614992c6ef74e88",
+    "text": "DETAIL]",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "1e69276067537101e6aafb35a5c8b2d6",
+    "text": "DATE DESCRIPTION Beginning Balance 1129 Qukpy Wh Zelle Pymn From Karyna Zagruzna 8908395256 1129 ickpa rom Karyna agruzna 8906353185 1129 C uh 117 Uber Technologies Inc 866-576-1039 CA Card 8556 1129 Card Purchase 11/27 Uber Technologies Inc 866-576-1039 CA Card 8556",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>DATE</th><th>DESCRIPTION Beginning Balance</th><th></th></tr></thead><tbody><tr><td>11129</td><td>Quick| With Zelle Pa</td><td>ent From Karyna Zagruzna 8908395256</td></tr><tr><td>1129</td><td colspan=\"2\">Quickpay With Zelle Payment From Karyna Zagruzna 8906359185</td></tr><tr><td>1129</td><td>Card Purchase 8556</td><td>1127 Uber Technologies Inc 866-576-1039 CA Card</td></tr><tr><td>1129</td><td>Card Purchase 8556</td><td>11/27 Uber Technologies Inc 866-576-1039 CA Card</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "9d69606679bb02c2d614992c6ef74e88",
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "e329f542866e38fd1dd6ebeeb6fdcaf6",
+    "text": "Account Activity Details - continued",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "694f22c4adaf03fca650fc0bb9f5293f",
+    "text": "Date Description Cheques & Debits (5) Deposits & Credits (S) 23 Feb VSA DEP11153038 268.40 BRTO BR - Debit Memo 0498 EDC BCAP fees up to Jan 2022 59.55 VSA FEE11187044 0.04 MC FEE 11153038 3.54 VSA FEE11153038 5.26 24 Feb VSA DEP11187044 2.83 VSA DEP11153038 81.42",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th></th><th>Description</th><th>Cheques &amp; Debits ($)</th><th>Deposits &amp; Credits ($)</th></tr></thead><tbody><tr><td rowspan=\"5\">23 Feb</td><td>VSA DEP11153038</td><td></td><td>268.40</td></tr><tr><td>BRTO BR - Debit Memo 0498 EDC BCAP fees up to Jan 2022</td><td>59.55</td><td></td></tr><tr><td>VSA FEE11187044</td><td>0.04</td><td></td></tr><tr><td>MC FEE 11153038</td><td>3.54</td><td></td></tr><tr><td>VSA FEE11153038</td><td>5.26</td><td></td></tr><tr><td rowspan=\"2\">24 Feb</td><td>VSA DEP11187044</td><td></td><td>2.83</td></tr><tr><td>VSA DEP11153038</td><td></td><td>81.42</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e329f542866e38fd1dd6ebeeb6fdcaf6",
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "3fbd3f858d42d681160d73df3828ce98",
+    "text": "Giro Dire redit From Grzegorz Labas 29.00 335.52 Ref: Food 124 322.58 9Jan Card Payment to Amznmktplace On 08 Jan 14.44 308.14 Card Payment to Amznmktplace On 06 Jan 455 258.19 Card Payment to Amznmktplace 0.66 257.53 Credits (S) Balance () Charges For The",
+    "metadata": {
+      "text_as_html": "<table><thead></thead><tbody><tr><td rowspan=\"4\">| L |</td><td colspan=\"3\">Gire Direct Credit From Grzegorz Labas Ref: Food</td><td></td><td>29.00</td><td>335.52</td></tr><tr><td>9Jan</td><td colspan=\"2\">Card Payment to Amznmktplace On 08 Jan</td><td>1294</td><td></td><td>322.58</td></tr><tr><td></td><td colspan=\"2\">Card Payment to Amznmktplace On 06 Jan</td><td>14.44</td><td></td><td>308.14</td></tr><tr><td></td><td>Card</td><td>Payment to Amznmktplace</td><td>49.95</td><td></td><td>258.19</td></tr><tr><td>s &amp;</td><td>Credits ()</td><td>Balance ($)</td><td>Charges For The</td><td>0.66</td><td></td><td></td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e329f542866e38fd1dd6ebeeb6fdcaf6",
+      "filename": "18.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "f6a90686303d7ce8265802ecc78600db",
+    "text": "Date Details Debit \u20ac Credit\u20ac Balance\u20ac 3 Oct 2018 BALANCE FORWARD 1296.11 EMS699100303304502 252.00 |E18100358216939 *INET VIV AND ZORA 1477.84 D/D Medecins Sans 10.00 GTSSDDM 182710TXL D/D Padraig Thornt 60.26 GTSSDDM 1827506WA 0.01 4 Oct 2018 | AIRBNB UK 38.52",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>&lt;l</th><th>Date</th><th>Details</th><th>Debit \u20ac</th><th>Credit\u20ac</th><th>Balance\u20ac</th></tr></thead><tbody><tr><td></td><td>3 Oct 2018 4 Oct 2018</td><td>BALANCE FORWARD EMS699100303304502 |E18100358216939 *INET VIV AND ZORA D/D Medecins Sans GTSSDDM 182710TXL D/D Padraig Thornt GTSSDDM 1827506WA AIRBNB UK</td><td>1477.84 10.00 60.26</td><td>252.00 38.52</td><td>1296.11 0.01</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e329f542866e38fd1dd6ebeeb6fdcaf6",
+      "filename": "18.png"
+    }
+  }
+]

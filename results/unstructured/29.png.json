@@ -1,0 +1,167 @@
+[
+  {
+    "type": "Image",
+    "element_id": "dc2b346176fd0aee2c83a48e9bbc94a7",
+    "text": "e",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "f2d9a8d25ffa66ce28e037e48236e177",
+    "text": "Handyman Services",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a20b7b488a042843dd162be1a7b36674",
+    "text": "3150 McGavock Pk, Nashville, Tennessee, 37214, US (555) 555-5555 | hello@handyman.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f2d9a8d25ffa66ce28e037e48236e177",
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "e8b1aa8a88e45c9a26a3bcdc14174e7b",
+    "text": "RECIPIENT:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "ce785c499c07c600b584995077e68287",
+    "text": "Nicole Santos",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "51576c4cdf520233bf3c14ba7889bb5c",
+    "text": "1 Titans Way Nashville, Tennessee 37213",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "ce785c499c07c600b584995077e68287",
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "7e0a0c5af188a032a99bdb4401115eb0",
+    "text": "Invoice #1050 | Issued 2024-02-19 Due 2024-03-19 To 150 Total $621.50",
+    "metadata": {
+      "text_as_html": "<table><tbody><tr><td>Invoice #1050</td><td>|</td></tr><tr><td>Issued</td><td>2024-02-19</td></tr><tr><td>Due</td><td>2024-03-19</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "ce785c499c07c600b584995077e68287",
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "367b07cbeae14a2379505aaadd72663e",
+    "text": "For Services Rendered",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "6c74f17024e63e5570de5189f6334420",
+    "text": "PRODUCT / SERVICE DESCRIPTION Qry. UNIT TOTAL PRICE Bathroom Tile Labour + materials. 1 technician for 2 1 550.00 $550.00 Replacement days",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>PRODUCT / SERVICE</th><th>DESCRIPTION</th><th>Qry.</th><th>UNIT PRICE</th><th>TO</th></tr></thead><tbody><tr><td>Bathroom Tile Replacement</td><td>Labour + materials. 1 technician for 2 days</td><td></td><td>550.00</td><td>$550.00</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "367b07cbeae14a2379505aaadd72663e",
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "938d9bce77d3ea19be03f5a7a5808260",
+    "text": "Thanks for your business!",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "367b07cbeae14a2379505aaadd72663e",
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "c7b379836d641c8e28e2794a8fcf9c7b",
+    "text": "Subtotal $550.00 Tax Rate $71.50 (13%) Total $621.50",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Subtotal</th><th>$550.00</th></tr></thead><tbody><tr><td>Tax Rate (13%)</td><td>$71.50</td></tr><tr><td>Total</td><td>$621.50</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "367b07cbeae14a2379505aaadd72663e",
+      "filename": "29.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "5115bdb8ea36890fdb211bae88ee0a59",
+    "text": "POWERED BY \u00a9 JOBBER",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "29.png"
+    }
+  }
+]

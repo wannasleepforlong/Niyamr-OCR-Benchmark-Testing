@@ -1,0 +1,203 @@
+[
+  {
+    "type": "Image",
+    "element_id": "28f88f4516b627b3e5eafa84b8018092",
+    "text": "3 YOUR LOGO",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "7e43ff51fa47ce2562f83e33b09845ed",
+    "text": "Steve Y. Jame 2089 Rosewood Lane New York, NY 10031 steve@mail.com",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "d8091ea1d2f191716a9ff47db85ddf07",
+    "text": "Billed To",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7e43ff51fa47ce2562f83e33b09845ed",
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f4d091751fda9fa1b141fa0f850e7b09",
+    "text": "ABC Company 3868 Ashton Lane Austin, TX 78702",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "d8091ea1d2f191716a9ff47db85ddf07",
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e463d491ec42aa9274b5a1a4735bca9d",
+    "text": "billing@adc.com +908765283",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "d8091ea1d2f191716a9ff47db85ddf07",
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "c11b896f3e3d769225b8949f74d8e8b2",
+    "text": "INVOICE",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7e43ff51fa47ce2562f83e33b09845ed",
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e2c9463d8dba3908eee1c9a7fea6273c",
+    "text": "Invoice No. 1234567",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "c11b896f3e3d769225b8949f74d8e8b2",
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "4f905bb0349200643faad78afba9b60d",
+    "text": "Date: May 25, 2023 Due date: April 1, 2023",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e3ebd8d450a65b64d7bee1207e489a07",
+    "text": "May 25, 2023",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "66c8d6f9bb868534e5b23ca8c225cd35",
+    "text": "Date:",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f1a276c9a2bad04a147f16fc66f636d2",
+    "text": "April 1, 2023",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ff4c34a6ee5bfbab8e64760db32b5932",
+    "text": "Due date:",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "1a3536b2f3433037e705c83018bcfb6d",
+    "text": "SERVICE HOURS RATE TOTAL Created mockups $22 $176 Edited mockups $110 Started building prototypes Finalized prototypes $176 Built brand assets $88 TOTAL $550",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>SERVICE</th><th>HOURS</th><th>RATE</th><th>TOTAL</th></tr></thead><tbody><tr><td>Created mockups</td><td></td><td>$22</td><td>$176</td></tr><tr><td>Edited mockups Started building prototypes</td><td></td><td></td><td>$110</td></tr><tr><td>Finalized prototypes</td><td></td><td></td><td>$176</td></tr><tr><td rowspan=\"2\">Built brand assets</td><td></td><td></td><td>$88</td></tr><tr><td></td><td>TOTAL</td><td>$550</td></tr></tbody></table>",
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "bfd51050d3bed0a269e13c520fadf758",
+    "text": "THANKS FOR YOUR BUSINESS!",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a95e3dd1c60e8e7c162279f83a3da51d",
+    "text": "www.yourwebsite.com",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "28.jpg"
+    }
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "type": "Image",
+    "element_id": "5fb8eedd7ca90ba21249b1116fc378e4",
+    "text": "O SBI",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "4.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "24f511a4712bd11ed69329eb29f924d6",
+    "text": "Account Name Mrs. BADDU Address V/P KALWABADA TEH-MAKRANA MAKRANA NAGAUR-341505 Nagaur Date 4 Nov 2019 Account Number 00000061068722344 REGULAR SB CHQ-INDIVIDUALS URAL-INR Account Description Branch MAKRANA Drawing Power 0.00 Interest Rate(% p.a.) 3.25 MOD Balance 0.00 CIF No, 71104584150 IFS Code SBIN0031113 MICR Code 341002005 Nomination Registered No Balance as on 1 Sep 2019 :2,994.76",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "4.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e965f1952d013312e35dedef8387dac0",
+    "text": "00000061068722344",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "4.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "a99dfe781d60f630232e17d596b0ca65",
+    "text": "Account Statement from 1 Sep 2019 to 4 Nov 2019",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "4.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "9f8bb57ebf14a36573d851ae054d80d8",
+    "text": "Debit Credit Balance 1Sep 2019| 1 Sep 2019|BY TRANSFER-INB M00077 5,000.00 7.994.76 13/XX2811/IMPS Txn- IMPS924416044700/97720435 M207 1 Sep 2019( 1 Sep 2019|BY TRANSFER-INB MAC00033202020 2,000.00 9,994.76 IMPS924416044725/97720435 13/XX2811/IMPS Txn- MAC00033202020 2Sep 2019| 2 Sep 2019|BY TRANSFER- TNFE 33.844.76 NEFT*RBISOGORJEPRBI246 0 TREASURY 7044302 31,844.76 6 Sep 2019| 6 Sep 2019 ( card-OTHPG 9249011047960NE7 COMMUNICATIONS LNOIDA debit card-OTHPG COMMUNICATIONS LNOIDA 9011058000 I i card-OTHPG 21 078930NEQ7 COMMUNICATIONS LNOIDA- I s card-OTHPG 21299610NES7 MMUNCTION LNOIDA- I s i bl card-OTHPG 1 330800NE7 COMMUNICATIONS LNOIDA- e l card-SBIPG 75MI MUMBAI- I T 9 Sep 2019| 9 Sep 2019|BY TRANSFER-INB MAB00033677292 24.074.76 IM25 772777 MAB00033677292 20,074.76 12 12 ATM WDL-ATM 7 B e W",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Txn Date</th><th>|Value Date</th><th>Description</th><th>Ref No./Cheque No.</th><th>Debit</th><th>Credit</th><th>Balance</th></tr></thead><tbody><tr><td>1Sep 2019|</td><td>1 Sep 2019|BY</td><td>TRANSFER-INB 13/XX2811/IMPS Txn- IMPS924416044700/97720435</td><td>MAB00033207679 MAB00033207679</td><td></td><td>5,000.00</td><td>7.994.76</td></tr><tr><td>1 Sep 2019(</td><td>1 Sep 2019|BY</td><td>TRANSFER-INB IMPS924416044725/97720435 13/XX2811/IMPS Txn-</td><td>MAC00033202020 MAC00033202020</td><td></td><td>2,000.00</td><td>9,994.76</td></tr><tr><td>2Sep 2019|</td><td>2 Sep 2019|BY</td><td>TRANSFER- NEFT*RBISOGORJEPRBI246 1906242380*REASURY</td><td>TNFE 7044302</td><td></td><td></td><td>33.844.76</td></tr><tr><td>6 Sep 2019|</td><td>6 Sep 2019</td><td>[by deblit card-OTHPG 9249011047960NE7 COMMUNICATIONS LNOIDA</td><td></td><td></td><td></td><td>31,844.76</td></tr><tr><td></td><td></td><td>debit card-OTHPG 9011058000 COMMUNICATIONS LNOIDA</td><td></td><td>==</td><td></td><td>844.76</td></tr><tr><td></td><td></td><td>l card-OTHPG 021 078930NEQ7 COMMUNICATIONS LNOIDA-</td><td>I</td><td>s</td><td></td><td></td></tr><tr><td></td><td></td><td>card-OTHPG 21299610NES7 MMUNIION LNOIDA-</td><td>I</td><td>s</td><td></td><td>i</td></tr><tr><td></td><td></td><td>bl card-OTHPG 1 330800NE7 COMMUNICATIONS LNOIDA-</td><td></td><td>e</td><td></td><td></td></tr><tr><td></td><td></td><td>l card-SBIPG 7MIT MUMBAI-</td><td>I</td><td></td><td>T</td><td></td></tr><tr><td>9 Sep 2019|</td><td>9 Sep 2019|BY</td><td>TRANSFER-INB IMPS925219679279/82337779 /-</td><td>MAB00033677292 MAB00033677292</td><td></td><td></td><td>24.074.76</td></tr><tr><td>12</td><td>12</td><td>ATM WDL-ATM 7</td><td></td><td></td><td></td><td>20,074.76</td></tr><tr><td></td><td></td><td>B</td><td></td><td></td><td>s</td><td></td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "a99dfe781d60f630232e17d596b0ca65",
+      "filename": "4.png"
+    }
+  }
+]

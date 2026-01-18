@@ -1,0 +1,266 @@
+[
+  {
+    "type": "NarrativeText",
+    "element_id": "a9c701342c45a18b4751c857ee2dfb0c",
+    "text": "A Company With A Clever Name mcornejo@accusoft.com WM A Address S Tampa",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "e41743cd84151021987af0b502d5e22f",
+    "text": "@ docubee",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "47470110eddbec989b3b5dd1a9c065a2",
+    "text": "Commercial Invoice",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a46ce2b7ca3814f02cd9119540d9b39d",
+    "text": "P.O. # 123456789",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "47470110eddbec989b3b5dd1a9c065a2",
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "63cccf36a10808290f7b6a0d1495688d",
+    "text": "BILLTO John Smith mcornejo@accusoft.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "47470110eddbec989b3b5dd1a9c065a2",
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "2bcbe1bf8f32ca6785495cd42e0dd335",
+    "text": "1234 Aother R4, Tamp AL",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "47470110eddbec989b3b5dd1a9c065a2",
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "b1f712e0375fbac4428be40d0d532b24",
+    "text": "PREPARED DATE November 23, 2023 DUE DATE November 30, 2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e5a878ac1c8a8c50abeae5eb94d6d11e",
+    "text": "PREPARED DATE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a76c6513c2e594c8a2f66f5768dc830e",
+    "text": "November",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "5ca28c4bc39c50ba994161fc6d21abee",
+    "text": "November 23, 2023 DUE DATE November 30, 2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e5887603290892ab8bcc44febd7bdcdb",
+    "text": "23, 2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f55bd284af0847269cc941d473e691b2",
+    "text": "November",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "2c9cad9bf86e416795615caf943ecd2c",
+    "text": "30, 2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "139abb713e2dfe7e643aac7e1dc38087",
+    "text": "ary | PRICE TOTAL Nails 1000 .01 10.00 Caulk 5 1.25 6.25 Frame 2 12.00 24,00 40.25 Notes: Payment upon deivery Discount: Sales Tax: 2.05 Other Cost(s): 42.30",
+    "metadata": {
+      "text_as_html": "<table><tbody><tr><td>Nails</td><td>1000</td><td>.01</td><td>10.00</td></tr><tr><td>Caulk</td><td>5</td><td>1.25</td><td>6.25</td></tr><tr><td>Frame</td><td>2</td><td>12.00</td><td>24,00</td></tr><tr><td rowspan=\"5\">Notes: Payment upon devery</td><td></td><td></td><td>40.25</td></tr><tr><td colspan=\"2\">Discount:</td><td></td></tr><tr><td>Sales Tax:</td><td></td><td>2.05</td></tr><tr><td>Other Cost(s):</td><td></td><td></td></tr><tr><td>Total:</td><td></td><td>42.30</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "8d7654fc3543d450c82d58f66daaa15b",
+    "text": "AGREED AND ACCEPTED:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "d7778ab0437648eb164960d7a2369d03",
+    "text": "Fobw Swth,",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "33fa37260beb009239ec946dd7c9469a",
+    "text": "Name",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "cd1a001f956bd73bf5dc792aa5f28447",
+    "text": "John Smith Title",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "20a9dc0b1604c57afb3601240b24f4db",
+    "text": "Nmde 11 303",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "5292eaa5b18431df8f732401f244273a",
+    "text": "Date",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "16.png"
+    }
+  }
+]

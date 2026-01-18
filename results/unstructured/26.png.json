@@ -1,0 +1,202 @@
+[
+  {
+    "type": "Title",
+    "element_id": "ddf17123d3c330e18ad43d02435fd114",
+    "text": "Your Company Inc.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fa8b2a7926184502f35b194d40ac5d4c",
+    "text": "1234 Company St, Company Town, ST 12345",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "ddf17123d3c330e18ad43d02435fd114",
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "203654bf2a7c03108181e689f437dcfa",
+    "text": "& Upload Logo",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "bbf0e393e2159ae5fe1a871cb6346522",
+    "text": "COMPUTER INVOICE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "890b18788a5b9590457b60ed555604ce",
+    "text": "Bill To",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "bbf0e393e2159ae5fe1a871cb6346522",
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "b7463d1aa010ace94d7e9c35a9b8027d",
+    "text": "Invoice # 0000007 Customer Name Invoice date 10-02-2025 1234 Customer St, Customer Town, ST 12345 Due date 10-16-2025",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "478420ddde1d84742bc5e193d109c191",
+    "text": "Invoice #",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "1c17b60e06e97e8fff34f0397b2a6429",
+    "text": "Invoice date",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fa46567cea14c580f62badc6d583732c",
+    "text": "10-02-2025",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "dcda63dffc8698863fdb14462257c12c",
+    "text": "Due date",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "01e16fc887b570e5798b37113b32bb32",
+    "text": "10-16-2025",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "d2d8bb8e26a815f8a0154f072c13571d",
+    "text": "QTY Desc Pri Amount 1 Custom-built desktop PC 1200.00 $1200.00 1 27-inch 4K monitor 350.00 $350.00 1 Wireless keyboard & mouse combo 75.00 $75.00 50.00 $100.00 2 Software installation & setup (per program) Subtotal $1725.00 Sales Tax (5%) $86.25 Total (USD) $1811.25",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>QTY</th><th>Descri</th><th></th><th>Pri</th><th>Amount</th></tr></thead><tbody><tr><td>1</td><td>Custom-built desktop PC</td><td></td><td>1200.00</td><td>$1200.00</td></tr><tr><td>1</td><td>27-inch 4K monitor</td><td></td><td>350.00</td><td>$350.00</td></tr><tr><td>1</td><td>Wireless keyboard &amp; mouse combo</td><td></td><td>75.00</td><td>$75.00</td></tr><tr><td rowspan=\"4\">2</td><td>Software installation &amp; setup (per program)</td><td></td><td>50.00</td><td>$100.00</td></tr><tr><td></td><td>Subtotal</td><td></td><td>$1725.00</td></tr><tr><td></td><td>Sales Tax (5%)</td><td></td><td>$86.25</td></tr><tr><td></td><td>Total (USD)</td><td></td><td>$1811.25</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "6b9d8b30267d755de81155fac78f026e",
+    "text": "Terms and Conditions",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "08e5b83775b653cce73798ab7a232231",
+    "text": "Payment is due in 14 days",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "6b9d8b30267d755de81155fac78f026e",
+      "filename": "26.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9d5a0ba71636b3381721232c480bcd14",
+    "text": "Please make checks payable to: Your Company Inc.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "6b9d8b30267d755de81155fac78f026e",
+      "filename": "26.png"
+    }
+  }
+]

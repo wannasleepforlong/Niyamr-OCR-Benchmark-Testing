@@ -1,0 +1,331 @@
+[
+  {
+    "type": "Image",
+    "element_id": "f053613d66847780b6c43b0657ab119d",
+    "text": "INVOICE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "59252904ed86f24a45217b11c231578f",
+    "text": "East Repair Inc.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ef76c6aedb58a9cbda4ceba3e89bbc4a",
+    "text": "1912 Harvest Lane New York, NY 12210",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "56151d4a4223d4e5270e15fd3a43288a",
+    "text": "",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "6438a0b84c52d187ca4070b055e2b845",
+    "text": "BILLTO",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "7b378cc7eb23d6321889decde8e53b66",
+    "text": "BILLTO",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "68471811b0b0a84fc52b1ccba6d04072",
+    "text": "John Smith 2 Court Square New York, NY 12210",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7b378cc7eb23d6321889decde8e53b66",
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "bf241b7f2a85a2a547c912eac3e20a66",
+    "text": "SHIPTO",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7b378cc7eb23d6321889decde8e53b66",
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "4c359be7c9fb07b8b3548ba524f12257",
+    "text": "John Smith 3787 Pineview Drive Cambridge, MA 12210",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7b378cc7eb23d6321889decde8e53b66",
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "a155a355c51368286fca8447c0ed4c17",
+    "text": "INVOICE # Us-001 INVOICE DATE 11/02/2019 PO# 2312/2019 DUE DATE 26/02/2019",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a1ed67bfaf4855e330b1ad77273b6e09",
+    "text": "INVOICE #",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8ddd50e7448f1dd6dac39686860b2e0f",
+    "text": "Us-001",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c14dd48ae4dc92837c8fe335d6a11533",
+    "text": "INVOICE DATE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "6d4e33be0a41ce5d4a76852eed004d28",
+    "text": "11/02/2019",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c07aebb140c6869643d4d3b77b9e3adc",
+    "text": "PO#",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fbfaab58515771451c2012fbd0605109",
+    "text": "2312/2019",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "aedcc73a739b578edbdabaa20c15d140",
+    "text": "DUE DATE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f0f27211c6188f55eecf3e9a358c2e1f",
+    "text": "26/02/2019",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "609ec7f575f320c7ab3f2c143f2884c7",
+    "text": "ary DESCRIPTION UNIT PRICE AMOUNT Front and rear brake cables 100.00 100.00 New set of pedal arms 15.00 30.00 Labor 3hrs 5.00 15.00 Subtotal 145.00 Sales Tax 6.25% 9.06 TOTAL $154.06",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>ary</th><th>DESCRIPTION</th><th>UNIT PRICE</th><th>AMOUNT</th></tr></thead><tbody><tr><td></td><td>Front and rear brake cables</td><td>100.00</td><td>100.00</td></tr><tr><td></td><td>New set of pedal arms</td><td>15.00</td><td>30.00</td></tr><tr><td rowspan=\"4\"></td><td>Labor 3hrs</td><td>5.00</td><td>15.00</td></tr><tr><td></td><td>Subtotal</td><td>145.00</td></tr><tr><td></td><td>Sales Tax 6.25%</td><td>9.06</td></tr><tr><td></td><td>TOTAL</td><td>$154.06</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "7a36cddc44cb14d3ac19e0f8eac047bd",
+    "text": "S",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "e487b7808a108fd9cd9322b4677e7c2f",
+    "text": "TERMS & CONDITIONS",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "6bcaed5b7b4c2ae9a3488fc5ef6ad81b",
+    "text": "Jhank you",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9007702895fa0ab98c7bf5b53e76ad50",
+    "text": "Payment is due within 15 days",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "c672e8f82f4b0b6581dddf290642b92a",
+    "text": "Please make checks payable to: East Repair Inc.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f70fb9b9789377007236f2f82f272227",
+    "text": "Please make checks payable to: East Repair Inc.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "31.png"
+    }
+  }
+]

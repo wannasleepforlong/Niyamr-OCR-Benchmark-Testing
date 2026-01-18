@@ -1,0 +1,136 @@
+[
+  {
+    "type": "Title",
+    "element_id": "3ea989b205de340b4337a59409bca32e",
+    "text": "Bank Statement Online",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "11.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "85549cd0add111941b088253c64195e0",
+    "text": "Bank Name: First Secure Bank Account Holder: Jane Doe Account Number: 9876543210 Period: July 1, 2023, to July 31, 2023 Website: www.firstsecurebank.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "11.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "9708bb4a47126a77bc829156cca3d749",
+    "text": "Summary",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "11.png"
+    }
+  },
+  {
+    "type": "ListItem",
+    "element_id": "e0cd9fc56682a1c13be8ba160e9e3429",
+    "text": "o Opening Balance: $3,200.00",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "9708bb4a47126a77bc829156cca3d749",
+      "filename": "11.png"
+    }
+  },
+  {
+    "type": "ListItem",
+    "element_id": "b2c1d43efeb123159f94e28c6d05e960",
+    "text": "o Clusing Balance. $4,450.00",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "9708bb4a47126a77bc829156cca3d749",
+      "filename": "11.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "8361b4e811cac2eebce4b5372eda3b9f",
+    "text": "Transactions",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "11.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "dec2e532b6c6bee012b43bed33d5a83e",
+    "text": "Date Withdrawal Balance Description Deposit 07/01/2023 Opening Balance $3,200.00 07/02/2023 ATM Withdrawal $200.00 $3,000.00 07/05/2023 Direct Deposit - Paycheck $1,500.00 $4,500.00 07/10/2023 Online Transfer - Rent $800.00 $3,700.00 07/15/2023 Grocery Store $150.00 $3,550.00 07/20/2023 Utility Bill Payment $100.00 $3,450.00",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Date</th><th>Description</th><th>Withdrawal</th><th>Deposit</th><th>Balance</th></tr></thead><tbody><tr><td>07/01/2023</td><td>Opening Balance</td><td></td><td></td><td>$3,200.00</td></tr><tr><td>07/02/2023</td><td>ATM Withdrawal</td><td>$200.00</td><td></td><td>$3,000.00</td></tr><tr><td>07/05/2023</td><td>Direct Deposit - Paycheck</td><td></td><td>$1,500.00</td><td>$4,500.00</td></tr><tr><td>07/10/2023</td><td>Online Transfer - Rent</td><td>$800.00</td><td></td><td>$3,700.00</td></tr><tr><td>07/15/2023</td><td>Grocery Store</td><td>$150.00</td><td></td><td>$3,550.00</td></tr><tr><td>07/20/2023</td><td>Utility Bill Payment</td><td>$100.00</td><td></td><td>$3,450.00</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "8361b4e811cac2eebce4b5372eda3b9f",
+      "filename": "11.png"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "ddde3664d35d69f87a59c3ccbb533970",
+    "text": "Copyright",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "11.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "671eeaf6a903cc1c83fc864b75ddbac6",
+    "text": "@",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "11.png"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "b0b85bdb8e1baf4241dddadcc1dc9b2b",
+    "text": "SampleTemplates.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "11.png"
+    }
+  }
+]

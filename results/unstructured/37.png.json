@@ -1,0 +1,226 @@
+[
+  {
+    "type": "Title",
+    "element_id": "deeecb502d14d6b4c8054830fc9196a6",
+    "text": "Sample bank statement",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "dd2532705b9ebf4bc331319c39f484e8",
+    "text": "21 August 2025 Page 10f 2 Document requested by: Your Account JANE SMITH 123 STREET ST, Sort Code XX-XX-XX CITY A0 OAA Account Number XXXXXXXXX",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "66390acbfdf580df84d498f00df0ad9f",
+    "text": "(Address last updated 13 September 2024)",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "60ac1e919b85577f89963bb05a33e12e",
+    "text": "CURRENT ACCOUNT",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9225f48302851df2ac3beab93d4f92d5",
+    "text": "1July 2025 to 31 July 2025",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "cbf7ebc7377f592b95d30d9c119b52dd",
+    "text": "Money In \u00a33,765.20 Balance on 1July 2025 \u00a32,350.12 Money Out \u00a32,154.30 Balance on 31 July 2025 \u00a33961.02",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "a97e8a4d1e1c557e607b8106886db850",
+    "text": "Money In \u00a33,765.20 Balance on 1July 2025 \u00a32,350.12 Money Out \u00a32,154.30 Balance on 31 July 2025 \u00a33961.02",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Money In</th><th>\u00a33,765.20</th><th>Balance on 1July 2025</th><th>\u00a32,350.12</th></tr></thead><tbody><tr><td>Money Out</td><td>\u00a32,154.30</td><td>Balance on 31 July 2025</td><td>\u00a33961.02</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a143615cfccad5cbe24126691be6e1eb",
+    "text": "Balance on 1July 2025",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "51730921350cb99e53e9fb922b9f71d5",
+    "text": "\u00a33,765.20",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "24cfdb4b80cffd35d892609ae1cbcc1b",
+    "text": "\u00a32,350.12",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f112b9dcd27e557214d6eec9a2d94e93",
+    "text": "Money In",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "b8df77672d237921e002c137275d26bc",
+    "text": "Balance on 31 July 2025",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a9dd0f730092490740a91881554ed651",
+    "text": "\u00a33961.02",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "edfb07acbab37075f4420adc3b2917a9",
+    "text": "Money Out",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "db9258a845145b1fa41f75195264b177",
+    "text": "Transactions",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "5ee767a9c57f3a1af9b8aa358c100b14",
+    "text": "Date Description Type Money In (\u00a3) Money Out (\u00a3) Balance PAY 1237.40 02 July 25 Pay 3,587.52 04 July 25 Withdrawal St. John CPT 300 3,287.52 04 July 25 Hotel DEB 87.60 3199.92 06 July 25 Streaming Subscription DD 12.99 3,186.93 06 July 25 Streaming Subscription DD 12.99 3,186.93",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Date</th><th>Description</th><th>Type</th><th>Money In (\u00a3)</th><th>Money Out (\u00a3)</th><th>Balance</th></tr></thead><tbody><tr><td>02 July 25</td><td>Pay</td><td>PAY</td><td>1237.40</td><td></td><td>3,587.52</td></tr><tr><td>04 July 25</td><td>Withdrawal St. John</td><td>CPT</td><td></td><td>300</td><td>3,287.52</td></tr><tr><td>04 July 25</td><td>Hotel</td><td>DEB</td><td></td><td>87.60</td><td>3199.92</td></tr><tr><td>06 July 25</td><td>Streaming Subscription</td><td>DD</td><td></td><td>12.99</td><td>3,186.93</td></tr><tr><td>06 July 25</td><td>Streaming Subscription</td><td>DD</td><td></td><td>12.99</td><td>3,186.93</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db9258a845145b1fa41f75195264b177",
+      "filename": "37.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "071483bd1a751cdf384140f17bd4ade1",
+    "text": "PayPal",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "37.png"
+    }
+  }
+]

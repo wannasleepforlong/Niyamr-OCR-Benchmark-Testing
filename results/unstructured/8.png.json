@@ -1,0 +1,298 @@
+[
+  {
+    "type": "Title",
+    "element_id": "c3ec5e09e0ff7d42db6df3bf0978148a",
+    "text": "INVOICE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "5f751326aa72c5e62cd3b2e123d11b4b",
+    "text": "Design Studio",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "e802d7133bfddb87497482489b91b6fd",
+    "text": "Bill To:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "655223d501f457ee37aea051aa789156",
+    "text": "Client Name: John Smith Company Name: ABC Corporation Billing Address: 123 EIm Street Green Valley Phone: (555) 555-5555 Email: john.smith@email.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "226ea503a369aefd648c0f5cda614397",
+    "text": "Invoice Number: $12023-001 Invoice Date: September 26, 2030",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "8661a44cb561659aef21098eebd256ef",
+    "text": "Service Details:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "f04313f813b2297695ca0dff1c395fc4",
+    "text": "Logo Design 1 project $500.00 $500.00 Brochure Design 2 projects $750.00 $1500.00 Website Redesign 1 project $800.00 $800.00 S W N = S hours $50.00 $250.00 Social Media Graphics",
+    "metadata": {
+      "text_as_html": "<table><tbody><tr><td>=</td><td>I Logo Design</td><td>1 project</td><td>$500.00</td><td>O $500.00</td></tr><tr><td>N</td><td>Brochure Design</td><td>2 projects</td><td>$750.00</td><td>$1500.00</td></tr><tr><td>W</td><td>Website Redesign</td><td>1 project</td><td>$800.00</td><td>$800.00</td></tr><tr><td>S</td><td>Social Media Graphics</td><td>S hours</td><td>$50.00</td><td>$250.00</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "8661a44cb561659aef21098eebd256ef",
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "7c9fdf90748063694f8cd44be8b0a1ec",
+    "text": "Terms and Conditions:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "ListItem",
+    "element_id": "66d3b718779ab8ba01e6c496cd93de9a",
+    "text": "\u00ab Payment is due upon receipt of this invoice.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7c9fdf90748063694f8cd44be8b0a1ec",
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "ListItem",
+    "element_id": "b5f2d3882ca8e6ef62eee4aef5e89e8c",
+    "text": "\u00ab Late payments may incur additional charges.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7c9fdf90748063694f8cd44be8b0a1ec",
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "ListItem",
+    "element_id": "49ca204613ce1ae3eb42f498da48f63c",
+    "text": "\u00ab Please make checks payable to Your Graphic Design Studio.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7c9fdf90748063694f8cd44be8b0a1ec",
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "85da6ce6439f26b267d4cb63dc7ad9d9",
+    "text": "Subtotal",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7c9fdf90748063694f8cd44be8b0a1ec",
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "c4b4f471f1880e3feb5981f7b85b9c8d",
+    "text": "$3050.00",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7c9fdf90748063694f8cd44be8b0a1ec",
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "c39a900a9ef14a9de3b891d5148f18eb",
+    "text": "Tax (8%)",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7c9fdf90748063694f8cd44be8b0a1ec",
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "5facb362337896a1db01094d29b835d0",
+    "text": "$244.00",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7c9fdf90748063694f8cd44be8b0a1ec",
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "4acdecfa062a601fbf3b94b0fe6ccb6a",
+    "text": "Total Amount Due $3294.00",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "7c9fdf90748063694f8cd44be8b0a1ec",
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "5b431c0c757c27190b1c285da494be0f",
+    "text": "Payment Method: Bank Transfer Due Date: October 15, 2030 Bank Account: 1234-5678-9012-3456",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "2cacc90a0a1b5de350cd29a705875a70",
+    "text": "Questions",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "c3e4d6e23cb79ed4a6257f8421b0c68f",
+    "text": "Email US: designstudio@email.com Call US: (123) 456-7890",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "ad1f509c5a797ccb53cd29aac3e825d8",
+    "text": "Date : September 26, 2030",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "aa5973d1133699ae6c79f211ab6f5355",
+    "text": "e",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "41db3490b23ae4efc038e902e80265f2",
+    "text": "John Smith",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "8.png"
+    }
+  }
+]

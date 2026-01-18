@@ -1,0 +1,321 @@
+[
+  {
+    "type": "Title",
+    "element_id": "0b31662fcb908f4570c2ac5c1f11d9b6",
+    "text": "CHOICE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "97e11974314c8edf7efa0a6e5373dae0",
+    "text": "JMartin Choice Bank Weet Virginia P O Box 990180 Country Roads, WV 70626-0180",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "0b31662fcb908f4570c2ac5c1f11d9b6",
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "21bc586508ea8888503f1ca9f879674b",
+    "text": "l b e a1 o de b o",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "28ede3914e9132cec1e5800ef84924b6",
+    "text": "0003422 DDA 001 LA 10806 N T 1 00000000 07 0000 Company Name Company Address State, ZIp",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "21bc586508ea8888503f1ca9f879674b",
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "334f4888ea060dcb15baa20105f4b871",
+    "text": "0003422 DDA 001 LA 10806 N T 1 00000000 07 0000",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "21bc586508ea8888503f1ca9f879674b",
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "31a494cda64a19f99583282dd468a4d0",
+    "text": "Account Summary",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "2a1ee9249c300617bdb981926659c34c",
+    "text": "Opening Balance $5,234.09 Withdrawals $2,395.67 Deposits $2,872.45 Closing Balance on Apr 18,2010 $9,710.87",
+    "metadata": {
+      "text_as_html": "<table><tbody><tr><td>Opening Balance</td><td>$5,234.09</td></tr><tr><td>Withdrawals</td><td>$2,395.67</td></tr><tr><td>Deposits</td><td>$2,872.45</td></tr><tr><td>Closing Balance on Apr 18, 2010</td><td>$9,710.87</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "31a494cda64a19f99583282dd468a4d0",
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "168c14ef8615e0ab9a0c4ed5e6e6b39d",
+    "text": "July 1, 2018 through July 31, 2018 Primary Account: 00000958581485",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "2736e7a4fc4d8bcb45870e0c1251759e",
+    "text": "CUSTOMER SERVICE INFORMATION",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "4ebe149d8c01e0a691d0b9377e4b18ce",
+    "text": "WebsSite: ww.choicebank.com Service Center 1-800-555-8935 Hearing Impaired 1-800-555-7383 Para Espanol: 1-877-565-4273 International Calls: 1-713-565-1679",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "71c5e1c8670c3cd9c6f593e38d176511",
+    "text": "WebsSite:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "0fb1f084b4e72f463b04dea299b99628",
+    "text": "ww.choicebank.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "6b570ab3e420cd834926619fcab529a2",
+    "text": "Service Center",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f5e9cf63b219e3d3b7c7af65b145b093",
+    "text": "1-800-555-8935",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "15d6527c951b004d047d44c1516ec09f",
+    "text": "1-800-555-7383",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c9b52c477f5a45e06a861d8c2bce7368",
+    "text": "Hearing Impaired",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ce394d72050c2f7302d71fbec61ac12a",
+    "text": "1-877-565-4273",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fc56b317b3315cdc5a74c34b6f1272cd",
+    "text": "Para Espanol:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "438c40f67a0673f5a9f446bd56995f7f",
+    "text": "International Calls:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "3f8ee4e52ec5ae64fc4213cfe9752bc4",
+    "text": "1-713-565-1679",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7228ea99c4662ba7658bea26bfe1efd7",
+    "text": "Contact us by phone for questions, on this statement, change information, and general inquiries, 24 hours a day, 7 days a week",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "a8d24022f838e8134cf4b88054a8e489",
+    "text": "I I \u00b0 IR",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "09a2b2e43415523bb5d499af9ea02f62",
+    "text": "Your Transaction Details",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "32.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "e11f9a23b637e67df86ebb29bedb444b",
+    "text": "Details Withdrawals Balance Deposits Apr 8 Opening Balance 5,234.09 Apr8 Insurance 27245 5,506.54 Apr 10 ATM 200,00 5,306.54 Internet Transfer 250.00 5,556.54 Apr 12 Apr 12 Payroll 2100.00 7,656.54 Apr 13 Bill payment 135,07 7.521.47 Apr 14 Direct debit 200,00 7.321.47 Apr 14 Deposit 250.00 7.567.87 525.72 Apr 15 Bill payment 7.042.15 Apr 17 Bill payment 327.63 6,714.52 Apr 17 Bill payment 729.96 5,984 .56 Apr 18 Insurance 27245 5,506.54 Apr 18 ATM 200.00 5,306.54 Internet Transfer 250.00 Apr 18 5,556.54 Apr 18 Payroll 2100.00 7,656.54 Apr 18 Bill payment 135,07 7.521.47 Apr 19 Direct debit 200,00 7.321.47 Apr 19 Deposit 250.00 7.567.87 525.72 Apr 19 Bill payment 7.042.15 Apr 20 Bill payment 3273 6,714.52 Apr 20 Bill payment 729.96 5,984.56 Apr 20 Deposit 250.00 7.567.87 Apr 20 Bill payment 525.72 7,04215 32763 Apr 20 Bill payment 6,714.52 Apr 21 Bill payment 729.96 5,984.56 Closing Balance $9,710.87",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th colspan=\"5\">Your Transaction Details</th></tr><tr><th>Date</th><th>Details</th><th>Withdrawals</th><th>Deposits</th><th>Balance</th></tr></thead><tbody><tr><td>Apr 8</td><td>Opening Balance</td><td></td><td></td><td>5,234.09</td></tr><tr><td>Apr 8</td><td>Insurance</td><td></td><td>27245</td><td>5,506.54</td></tr><tr><td>Apr 10</td><td>ATM</td><td>200,00</td><td></td><td>5,306.54</td></tr><tr><td>Apr 12</td><td>Internet Transfer</td><td></td><td>250.00</td><td>5,556.54</td></tr><tr><td>Apr 12</td><td>Payroll</td><td></td><td>2100.00</td><td>7,656.54</td></tr><tr><td>Apr 13</td><td>Bill payment</td><td>135.07</td><td></td><td>7.521.47</td></tr><tr><td>Apr 14</td><td>Direct debit</td><td>200,00</td><td></td><td>7.321.47</td></tr><tr><td>Apr 14</td><td>Deposit</td><td></td><td>250.00</td><td>7.567.87</td></tr><tr><td>Apr 15</td><td>Bill payment</td><td>525.72</td><td></td><td>74215</td></tr><tr><td>Apr 17</td><td>Bill payment</td><td>32763</td><td></td><td>6,714.52</td></tr><tr><td>Apr 17</td><td>Bill payment</td><td>729.96</td><td></td><td>5,984.56</td></tr><tr><td>Apr 18</td><td>Insurance</td><td></td><td>27245</td><td>5,506.54</td></tr><tr><td></td><td>ATM</td><td>200,00</td><td></td><td>5,306.54</td></tr><tr><td>Apr 18</td><td></td><td></td><td></td><td></td></tr><tr><td>Apr 18</td><td>Internet Transfer</td><td></td><td>250.00</td><td>5,556.54</td></tr><tr><td>Apr 18</td><td>Payroll</td><td></td><td>2100.00</td><td>7,656.54</td></tr><tr><td>Apr 18</td><td>Bill payment</td><td>135.07</td><td></td><td>7.521.47</td></tr><tr><td>Apr 19</td><td>Direct debit</td><td>200,00</td><td></td><td>7.321.47</td></tr><tr><td>Apr 19</td><td>Deposit</td><td></td><td>250.00</td><td>7.567.87</td></tr><tr><td>Apr 19</td><td>Bill payment</td><td>525.72</td><td></td><td>74215</td></tr><tr><td>Apr 20</td><td>Bill payment</td><td>32763</td><td></td><td>6,714.52</td></tr><tr><td>Apr 20</td><td>Bill payment</td><td>729.96</td><td></td><td>5,984.56</td></tr><tr><td>Apr 20</td><td>Deposit</td><td></td><td>250.00</td><td>7.567.87</td></tr><tr><td>Apr 20</td><td>Bill payment</td><td>525.72</td><td></td><td>7,042.15</td></tr><tr><td>Apr 20</td><td>Bill payment</td><td>3273</td><td></td><td>6,714.52</td></tr><tr><td rowspan=\"2\">Apr 21</td><td>Bill payment</td><td>729.96</td><td></td><td>5,984.56</td></tr><tr><td>Closing Balance</td><td></td><td></td><td>$9,710.87</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "09a2b2e43415523bb5d499af9ea02f62",
+      "filename": "32.png"
+    }
+  }
+]

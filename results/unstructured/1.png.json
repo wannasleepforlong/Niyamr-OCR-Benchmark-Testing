@@ -1,0 +1,139 @@
+[
+  {
+    "type": "Image",
+    "element_id": "1e36ade049264bd938bd24fbea367f27",
+    "text": "First Commonwealth FEDERAL CREDIT UNION",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "1.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "4db49a8c1c038c49b63960aa843b7524",
+    "text": "Date_Auqust 18, 2025",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "1.png"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "67ccb133ea151b18d269219ae84febc7",
+    "text": "1234",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "1.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e66969765a61cb60e61e13702484ee43",
+    "text": "Pay to the Order of",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "67ccb133ea151b18d269219ae84febc7",
+      "filename": "1.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "bb4b7ba298bc86e38e2d29da0508adc3",
+    "text": "LeHigh Voltage Co.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "67ccb133ea151b18d269219ae84febc7",
+      "filename": "1.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "839e78ce252512a18cc9ec67b9fbbba6",
+    "text": "$",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "67ccb133ea151b18d269219ae84febc7",
+      "filename": "1.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e98bb99b572e681bea5924698ea57ad7",
+    "text": "8723",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "67ccb133ea151b18d269219ae84febc7",
+      "filename": "1.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "69479e71472388ae45327eefeb39e9ec",
+    "text": "E- 23/00 ANANANNNN Dolars",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "67ccb133ea151b18d269219ae84febc7",
+      "filename": "1.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "81f26250e3f1f9d5372faabbda9a5931",
+    "text": "Memo_August 2025 Power Bil",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "67ccb133ea151b18d269219ae84febc7",
+      "filename": "1.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7d656e0627fc0ec5757170bc73ee948d",
+    "text": "ke",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "67ccb133ea151b18d269219ae84febc7",
+      "filename": "1.png"
+    }
+  }
+]

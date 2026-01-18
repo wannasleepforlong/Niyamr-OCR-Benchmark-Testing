@@ -1,0 +1,209 @@
+[
+  {
+    "type": "Image",
+    "element_id": "c52ff2c27c362e636ae168a1033d0f7d",
+    "text": "",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "e3f786ef88acacf9d129dcb30215a759",
+    "text": "BANDHAN BANK LIMITED",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "64b9ae0717581b1f39b9df469158d566",
+    "text": "BALANCE SHEET AS AT 31 MARCH, 2016",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "8fcb5393eef00211b502342991c2e96f",
+    "text": "& Liabilities 10,951,410,340 5,010,500,000 & Surplus 22,393,616,202 5,760,406 120,887,480,801 30,516,475,970 , liabilities and provisions 14,408,319,538 | wasoes| 5,268,878,798 | and balances with Reserve Bank of India 8,102,865,512 101,048 nce with Banks and Money at call and short notice 23,631,129422 37,580,336,328 . 124,375,461,153 2,372,311,281 1,086, . Assets 99,155 170,154,635 26\u00a2 12 49,018,264 . for collection Accounting Policies and Notes to Accounts 17418 jules referred to above form an of the Balance Sheet",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>&amp; Liabilities</th><th></th><th></th><th></th></tr></thead><tbody><tr><td></td><td></td><td>10,951,410,340</td><td>5,010,500,000</td></tr><tr><td>&amp; Surplus</td><td></td><td>22,393,616,202</td><td>5,760,406</td></tr><tr><td></td><td></td><td>120,887,480,801</td><td></td></tr><tr><td></td><td></td><td>30,516,475,970</td><td>s</td></tr><tr><td>liabilities and provisions</td><td></td><td>14,408,319,538</td><td>252,618,392</td></tr><tr><td></td><td>|</td><td>wasoes|</td><td>5,268,878,798</td></tr><tr><td>and balances with Reserve Bank of India</td><td></td><td>8,102,865,512</td><td>101,048</td></tr><tr><td>with Banks and Money at call and short notice</td><td></td><td>23,631,129422</td><td>4,012,502,224</td></tr><tr><td></td><td></td><td>37,580,336,328</td><td></td></tr><tr><td></td><td></td><td>124,375,461,153</td><td></td></tr><tr><td></td><td></td><td>2 281</td><td>1,086,120,891</td></tr><tr><td></td><td></td><td>99,155</td><td>170,154,635</td></tr><tr><td>_</td><td></td><td></td><td></td></tr><tr><td></td><td>12</td><td>49,018,264</td><td></td></tr><tr><td>for collection</td><td></td><td>.</td><td></td></tr><tr><td colspan=\"4\">17418 Accounting Policies and Notes to Accounts</td></tr><tr><td colspan=\"4\">referred to above form an of the Balance Sheet</td></tr></tbody></table>",
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "2f4aa6c724ea686914502e0caf136baa",
+    "text": "per our report of even date",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "2f36680ea4485f5b8322e97bfcc136eb",
+    "text": "S.R. Batlibol & Associates LLP",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "6d0f39058e494e3c0f7ee9155edb80ca",
+    "text": "Registration Number :- 101049W/E300004",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "6ca0992f85221ed172e3db05321872fb",
+    "text": "For Bandhan Bank Limited",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "76994c1f0c5483aa41a28c03ac61d0d2",
+    "text": "Amit Kabra",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e77606a7be7ff6824f6738550422b967",
+    "text": "Number",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "6bfe600161ea5b88e58c9541588b924a",
+    "text": ":",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "4772f6c4815f3a7f6e801c757481a72a",
+    "text": "94533",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "b731691e324383cd10f2ba530cce9507",
+    "text": "Sd/ S/- Dr. A. K. Lahiri Chandra Shekhar Ghosh Chairman Managing Director & CEO",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "a880d1775e967d7cc192410610e6e4d6",
+    "text": "Sd/- C.M. Dixit",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "64b9ae0717581b1f39b9df469158d566",
+      "filename": "10.jpg"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "f0e5897611a911dfcca84090788c1002",
+    "text": "sd/- Indranil Banerjee Sunil Samdani Company Secretary Chief Financial Officer",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "10.jpg"
+    }
+  }
+]

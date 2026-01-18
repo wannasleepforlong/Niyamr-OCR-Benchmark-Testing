@@ -1,0 +1,107 @@
+[
+  {
+    "type": "FormKeysValues",
+    "element_id": "9e0d68339cf9b8fbd398181948d756e5",
+    "text": "Bark Ledger HOFC Bank Accourt Number Statement Number",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "40.PNG"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "00443102d863bbf33a013e9052473307",
+    "text": "Bark Ledger",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "40.PNG"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "99568d8850030fa9e654b5a426d2a53b",
+    "text": "HOFC Bank",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "40.PNG"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a9a2dcecf704981408c418623ef4cbe9",
+    "text": "Accourt Number",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "40.PNG"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "115e3cbb604ab8eecbe7605f7cbd7432",
+    "text": "Statement Number",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "40.PNG"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "cc6ecee171cdc3481b966fba96ed676a",
+    "text": "Staternent il",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "40.PNG"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "d89bb93e32be3e0a2a0ce19981475d78",
+    "text": "30 Sep 2013",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "40.PNG"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "2d4557960a461bcb51d10fc878912e0f",
+    "text": "S N, Date Particulars Intrument No Credit Balance Opening Balance 1-10-2013 02141273604 Harjit Singh [ 5000 .00 500000 C 110013 Funds Transfor to Kotak 3,000 .00 0000 Cr 1-10-2013 Demat Charges for Jan 2011 2,500 00 25008 C 1-10-2013 KS Jin1 SP N URRND 100009 C 2:10-2013 18 Funds Transfer CRO2160120001274 1.5.00 251000 G 2-10-2013 KS 3in1 SP N URRND 0000694113 3250 579500 C 210-2003 NEFT AXISH 1056008840 HARNT SINGH 11054008240 3,500 00 22050 2:10-2003 KS Jin1 SP N URRND 0000905892 148500 80000 C 410013 02141273604 Marjit Singh 8.500.00 90000 C 410013 (2141273604 rjit Singh 010 1540 1255400 410-2003 02141273604 Harjit Singh on 1.780.00 ism G 510-2013 (2141273604 arjit Singh ) 1,50 .00 1 G 510-2013 02141273604 arjit Singh 013 1.780.00 1750140 O 510-2013 02941273604 Harjit Singh 350.00 15400 G 510-2013 02141273604 Marjit Singh 015 2,500 00 18765400 G 5-10-2013 02141273604 Harjit Singh 016 1,500.00 17265408 C 510-2013 (2941273604 Marjit Singh 1,500.00 1576400 O 08 1,500 00 54000 O 510-2013 02141273604 ajit Singh 019 135400 G 510-2013 02941273600 Harjit Singh 5102013 0214127304 Marjit Singh 1,000 00 1206400 G 5-10-2013 02941273604 Harjit Singh 174) 1.000.00 1164080 510-2013 02141273604 Marjit Singh 22900 95100 510013 02141273604 Marjit Singh 1.300.00 1051000 G SRNIRRReeNN B-10-2013 02941273600 Harjit Singh 4 1.79%.00 1250400 C",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>S</th><th>Na, Date Particulars</th><th>Istrument No</th><th></th><th>Credit</th><th>Balance</th></tr></thead><tbody><tr><td colspan=\"6\">0 Balance</td></tr><tr><td></td><td>1-10-2013 Singh</td><td>3</td><td>5 00.00</td><td></td><td>500000 C</td></tr><tr><td></td><td>110013 Funds Transfer to Kotak Securities</td><td></td><td>3,000 00</td><td></td><td>m Cr</td></tr><tr><td></td><td>1-10-2013 Demat Charges for Jan 2011</td><td>o</td><td>25000</td><td></td><td>250000 C</td></tr><tr><td>PORBNN</td><td>1-10-2013 KS Jin1 SP N URRND 00000913</td><td>o4</td><td></td><td>3,500 00</td><td>100009 Cr</td></tr><tr><td></td><td>2102013 18 Funds Transfer CR2160120001274</td><td>00</td><td>100</td><td></td><td>25nm G</td></tr><tr><td></td><td>210-2013 KS 3in1 SP N URRND 0000694113</td><td>06</td><td>321500</td><td></td><td>579500 G</td></tr><tr><td></td><td>202003 NEFT AXISHD54008840 HARNT SINGH</td><td>SI05008240</td><td></td><td>3,500 00</td><td>228500 C</td></tr><tr><td></td><td>210-2013 KS Jin1 SP N URRND 0000905892</td><td></td><td></td><td>18500</td><td>80008 Cx</td></tr><tr><td></td><td>410-2013 021471273604 Harjit Singh</td><td>e</td><td>8.5%00.00</td><td></td><td>930000 Cr</td></tr><tr><td></td><td>410013 0214127304 Marjit Singh</td><td>010</td><td>3154000</td><td></td><td>125540 G</td></tr><tr><td></td><td>410-2013</td><td>011</td><td>1.780.00</td><td></td><td>im G</td></tr><tr><td></td><td>02141273604 Harjit Singh</td><td></td><td></td><td></td><td>155340</td></tr><tr><td></td><td>510-2013 021471273604 Marfit Singh</td><td>012</td><td>1,%0.00</td><td></td><td>Cr</td></tr><tr><td></td><td>510-20103 02141273604 Harjit Singh (2141273604 Harjit</td><td>013</td><td>1.780.00 35500</td><td></td><td>17500 G</td></tr><tr><td></td><td>510-2013 Singh</td><td>0</td><td></td><td></td><td>.5 G</td></tr><tr><td></td><td>50-2013 0214127 %04 Marfit Singh</td><td>015</td><td></td><td></td><td>186400 Cr</td></tr><tr><td></td><td>5-10-2013 Singh</td><td>016</td><td></td><td>2,500 00</td><td>1755408 C</td></tr><tr><td>-</td><td>02941273604 Harjit ~ 510013 02141273604 Marjit Singh</td><td>o</td><td></td><td>1,500 00 1,500.00</td><td>1576400 G</td></tr><tr><td></td><td>02013 02141273604 Marjit Singh</td><td>018</td><td></td><td>1.500.00</td><td>U240 G</td></tr><tr><td></td><td>510-2013 121412738040 Harjit Singh</td><td>019</td><td></td><td>500 00</td><td>135400 G</td></tr><tr><td></td><td>5102013 0214127304 Marjit Singh</td><td>a0</td><td></td><td>1.000.00</td><td>12,6400 G</td></tr><tr><td></td><td>-10-2013 02141273604 Marjit Singh</td><td>174</td><td></td><td>1,000 00</td><td>116408</td></tr><tr><td></td><td>50-2013 0214273604 Marjit Singh</td><td>o2</td><td></td><td>22% 50</td><td>51 G</td></tr><tr><td>Nz</td><td>102013 02141273604 Marit Singh</td><td>174 23</td><td>1.</td><td></td><td>105140 G</td></tr><tr><td></td><td>10-2013 02141273604 Harjit Singh</td><td>024</td><td></td><td></td><td>1250000 Cr</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "40.PNG"
+    }
+  }
+]

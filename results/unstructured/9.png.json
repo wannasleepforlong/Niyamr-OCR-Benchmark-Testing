@@ -1,0 +1,552 @@
+[
+  {
+    "type": "Image",
+    "element_id": "ef31493783c4b163cae0d294a0ab575d",
+    "text": "AXIS BANK",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "d73032165ade15be03ec5fc1f4bf57c4",
+    "text": "PRAVEEN PATTAR",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "f901ce22c5269eaf281bcd70d35104ae",
+    "text": "Joint Holder :- -",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "d73032165ade15be03ec5fc1f4bf57c4",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "23fb5769a869fc211d7a8a74b5036595",
+    "text": "S/O0 CHANDRASHEKAR AT POST-DORANAHALLI (D SHAHAPUR YADGIR",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "d73032165ade15be03ec5fc1f4bf57c4",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "b49f39f2eb533127563b94cd105e4047",
+    "text": "ARNAAKA 585223",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "d73032165ade15be03ec5fc1f4bf57c4",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "9891965898612282c558153e3a966f87",
+    "text": "Customer No :840879335 Scheme :AGRICULTURE-POWER GOLD Currency :INR",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "96358c3f8fb6b1014281b11896d6ca90",
+    "text": "Customer No",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "249effc58b2ced291487e97dfe57175f",
+    "text": ":840879335",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "833a4262f457e028a7f1bfccd6568e9d",
+    "text": ":AGRICULTURE-POWER GOLD",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "95a0220259f8aab9032633ce4d082354",
+    "text": "Scheme",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a2a68542b8374196136372555c21cbb5",
+    "text": "Currency",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f7d6f506949be09f7cbd043a27153674",
+    "text": ":INR",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "f60848c093c07c1293aba241f700636e",
+    "text": "Statement of Axis Account No :911060066991435 for the period (From : 11-12-2011 To : 10-01-2012)",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "0ef730925409d7384352e73cdea6b93a",
+    "text": "10-01-2012)",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f60848c093c07c1293aba241f700636e",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "601e38c6ef70a610bc1e919cd4f2984f",
+    "text": "Tran Date Chq No Particulars Debit Credit Balance Init. Br OPENING BALANCE 00 27-12-2011 911060066991435 Loan Disbursement Debit 71000.00 -71000.00 1320 TRANSACTION TOTAL 71000.00 00 CLOSING BALANCE -71000.00",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Tran Date</th><th>Chq No</th><th>Particulars</th><th>Debit</th><th>Credit</th><th>Balance</th><th>Init. Br</th></tr></thead><tbody><tr><td></td><td></td><td>OPENING BALANCE</td><td></td><td></td><td>00</td><td></td></tr><tr><td rowspan=\"3\">27-12-2011</td><td></td><td>911060066991435 Loan Disbursement Debit</td><td>71000.00</td><td></td><td>-71000.00</td><td>1320</td></tr><tr><td></td><td>TRANSACTION TOTAL</td><td>71000.00</td><td>00</td><td></td><td></td></tr><tr><td></td><td>CLOSING BALANCE</td><td></td><td></td><td>-71000.00</td><td></td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f60848c093c07c1293aba241f700636e",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f833c9c884fd8b0fe34cac7829520601",
+    "text": "Unless the constituent notifies the bank immediately of any discrepancy found by him/her in this statement of Account, it will be taken that he/she has found the account correct.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f60848c093c07c1293aba241f700636e",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7d8d13d2be5f3dff0bb712a7d1aa5b5a",
+    "text": "The closing balance as shown/displayed includes not only the credit balance and / or overdraft limit, but also funds which are under clearing. It excludes the amount marked as lien, if any. Hence the closing balance displayed may not be the effective available balance. For any further clarifications, please contact the Branch.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f60848c093c07c1293aba241f700636e",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "4c0c8c2f18350e654f599e4da68a4353",
+    "text": "We would like to reiterate that, as a policy, Axis Bank does not ask you to part with/disclose/revalidate of your iConnect passord,login id and debit card number through emails OR phone call Further,we would like to reiterate that Axis Bank shall not be liable for any losses arising from you sharing/disclosing of your login id, password and debit card number to anyone. Please co-operate by forwarding all such suspicious/spam emails, if received by you, to customer.service@axisbank.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f60848c093c07c1293aba241f700636e",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "87cb81458ae09ef496f3de3ced4eda63",
+    "text": "Ahmedabad . REGISTERED OFFICE - AXIS BANK LTD,TRISHUL,Opp. Samartheswar Temple, Near Law Garden, Ellisbridge, 380006.This is a system generated output and requires no signature.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f60848c093c07c1293aba241f700636e",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "db34c67c763e769038d3b4bbe8fd096c",
+    "text": "Legends :",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "6aec53a82f39616d93ef440cbf28d5ca",
+    "text": "ICONN - Transaction trough Internet Banking",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ae13789a33d9b7eac018b88d3e3664e9",
+    "text": "VMT-ICON - Visa Money Transfer through Internet Banking",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a1bff2d4dd3aca0d9c945da85a7a70bf",
+    "text": "AUTOSWEEP - Transfer to linked fixed deposit",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9ac006be5df9fa542c96720993d3369f",
+    "text": "REV SWEEP - Interest on Linked fixed Deposit",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "6aaa1e79f1ec07417c0714461dab9fd5",
+    "text": "SWEEP TRF - Transfer from Linked Fixed Deposit / Account",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ae0f3c3a9ae88d244074e4c85b590fda",
+    "text": "VMT - Visa Money Transfer through ATM",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ae0a83f1449caf45f531ade242a16080",
+    "text": "CWDR - Cash Withdrawal through ATM",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "1f781e65ac54b9054f297246f76ce3fc",
+    "text": "PUR - POS purchase",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7ce5bfc36646e6c390bd688f0e74e002",
+    "text": "TIP/ SCG - Surcharge on usage of debit card at pumps/railway ticket purchase or hotel tips",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c6fdc2b3a315b346d7b6a4f3943252b5",
+    "text": "RATE.DIFF - Difference in rates on usage of card internationally",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "365fdf72bc18dda6170fd4baf2285ee4",
+    "text": "CLG -",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d03c0274e6862795a5db85c809835ebe",
+    "text": "CLG - Cheque Clearing Transaction",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "2fa56cefcceb9096df313204c859c207",
+    "text": "EDC",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "1fe840b9f4c619778a79fb291ee7952a",
+    "text": "-",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "97fc5495c81924c8b8bf7d4672ab7fab",
+    "text": "Credit transaction through EDC Machine",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e98b20beb67e4831bb4d0bc4e18b4276",
+    "text": "SETU - Seamless electronic fund transfer through AXIS Bank",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "96f6b3ac66d3d628f63c60c48e6cd523",
+    "text": "SETU -",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "0ea28d3b655addf6a2be9b326741aca4",
+    "text": "Int.pd - Interest paid to customer",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "3e3953429ce156b1549f4dd8afd0d353",
+    "text": "Int.Coll - Interest collected from the customer",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "4d214f08043e8678b356684311b76f3a",
+    "text": "++++ End of Statement ++++",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "db34c67c763e769038d3b4bbe8fd096c",
+      "filename": "9.png"
+    }
+  }
+]

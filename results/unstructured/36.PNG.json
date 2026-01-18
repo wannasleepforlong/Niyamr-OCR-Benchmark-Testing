@@ -1,0 +1,126 @@
+[
+  {
+    "type": "Title",
+    "element_id": "976db81b6250c83b1b563fdfe4a3493a",
+    "text": "Remittance Advice",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "36.PNG"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "83f7450d0ef54283d18d8ddd4cc7f072",
+    "text": "Payment To",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "976db81b6250c83b1b563fdfe4a3493a",
+      "filename": "36.PNG"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d22a2d41a3e554cde88987f84e6a3189",
+    "text": "Sup1",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "976db81b6250c83b1b563fdfe4a3493a",
+      "filename": "36.PNG"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "6dec1f57197e9f48a91d0603f7b2b9ff",
+    "text": "Date: 31/05/2021 Reference No: 2",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "36.PNG"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "a7f6b79dc95b4c19d540f7507bb07a8f",
+    "text": "Bill Number Bill Date Due Date Original Amount Balance Payment Bill 31/05/2021 31/05/2021 1000.00 1000.00 1000.00 SubTotal: R1,000.00 Credits Included: R100.00 Total R900.00",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Bill Number</th><th>Bill Date</th><th>Due Date</th><th>Original Amount</th><th>Balance</th><th>Payment</th></tr></thead><tbody><tr><td>Bill</td><td>31/05/2021</td><td>31/05/2021</td><td>1000.00</td><td>1000.00</td><td>1000.00</td></tr><tr><td></td><td></td><td></td><td>SubTotal:</td><td></td><td>R1,000.00</td></tr><tr><td></td><td></td><td></td><td>Credits Included:</td><td></td><td>R100.00</td></tr><tr><td></td><td></td><td></td><td>Total:</td><td></td><td>R900.00</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "36.PNG"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "18604b17581ce910ecd6281f91f1f5b0",
+    "text": "Credits Summary",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "36.PNG"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "08a3346b2ae70e382c2f5d855c257816",
+    "text": "Credit Number Credit Date Original Amount Balance Payment Supplier Credit 31/05/2021 100.00 100.00 100.00 R100.00",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Credit Number</th><th>Credit Date</th><th>Original Amount</th><th>Balance</th><th>Payment</th></tr></thead><tbody><tr><td rowspan=\"2\">Supplier Credit</td><td>31/05/2021</td><td>100.00</td><td>100.00</td><td>100.00</td></tr><tr><td></td><td>Total.</td><td></td><td>1 00.00</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "18604b17581ce910ecd6281f91f1f5b0",
+      "filename": "36.PNG"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "17643f5457ded88e72d6362568cf11c0",
+    "text": "Signature:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "18604b17581ce910ecd6281f91f1f5b0",
+      "filename": "36.PNG"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "953a23a33295e09ca12341531a1aa4f7",
+    "text": "\u2014",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "18604b17581ce910ecd6281f91f1f5b0",
+      "filename": "36.PNG"
+    }
+  }
+]

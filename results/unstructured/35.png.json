@@ -1,0 +1,317 @@
+[
+  {
+    "type": "Title",
+    "element_id": "e1a796afe46aa56b3945f06049c3bfb4",
+    "text": "RECEIPT",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "61ea180294b4f339f95543c24e00194e",
+    "text": "East Repair Inc.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c6c1095b95387c229ce8742902985625",
+    "text": "1912 Harvest Lane New York, NY 12210",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "dfb17e67e7eddf9f5435457f2770e743",
+    "text": "BILLTO",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a4c30d05e814e844cef0ed32c5e44ff3",
+    "text": "SHIPTO",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "cbda8c6c07d3732033d2897187f8a325",
+    "text": "RECEIPT #",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "770b918be749760e15a9e97f2288338f",
+    "text": "Us-001",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "57b3a3778af1f0961474614ce562a4fc",
+    "text": "John Smith 2 Court Square New York, NY 12210",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "0e306b58eba543b4e225fe159fbcbcb5",
+    "text": "John Smith 3787 Pineview Drive Cambridge, MA 12210",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "91913907a59e0e4d67c5f30c6892bc41",
+    "text": "RECEIPT DATE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "25e0d780e3916665bfc944025711ae2b",
+    "text": "PO#",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "a11324c06d0bfe389842550b2d78e7e2",
+    "text": "11/02/2019",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "3046ba47f8a0cab7a7e644fd48dc1685",
+    "text": "2312/2019",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "6702db9fc1864b4528b8e159aa812942",
+    "text": "DUE DATE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "7c8073f39a4d075a9636a7ac5fc84f7e",
+    "text": "26/02/2019",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e1a796afe46aa56b3945f06049c3bfb4",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "47017189c29f4382fc94e18c16b20442",
+    "text": "% ok ke k ke ok k ok sk k k e k ok k k e ok ok k ok ok k ke ok ok ok ok ok k k e ok ok ok ok ok ok ok ok",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "7673bee765ef294fb87a72fee8ae024c",
+    "text": "ary DESCRIPTION UNIT PRICE AMOUNT 1 Front and rear brake cables 100.00 100.00 15.00 30.00 New set of pedal arms Labor 3hrs 5.00 15.00 Subtotal 145.00 Sales Tax 6.25% 9.06 TOTAL $154.06",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>ary</th><th>DESCRIPTION</th><th>UNIT PRICE</th><th>AMOUNT</th></tr></thead><tbody><tr><td>1</td><td>Front and rear brake cables</td><td>100.00</td><td>100.00</td></tr><tr><td></td><td>New set of pedal arms</td><td>15.00</td><td>30.00</td></tr><tr><td rowspan=\"4\"></td><td>Labor 3hrs</td><td>5.00</td><td>15.00</td></tr><tr><td></td><td>Subtotal</td><td>145.00</td></tr><tr><td></td><td>Sales Tax 6.25%</td><td>9.06</td></tr><tr><td></td><td>TOTAL</td><td>$154.06</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "47017189c29f4382fc94e18c16b20442",
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "9ebaaea0473460b7785e03e2e6087619",
+    "text": "S",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "2d9ee127185a8eb50085edb129f0936c",
+    "text": "TERMS & CONDITIONS",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "d6037f9aef9b7684b46560713b385d76",
+    "text": "Jhank you",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "aba8c8df43f58e97fda244bf93b625c6",
+    "text": "Payment is due within 15 days",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c63fb80635a1ff09f4c5c0c3ad4b7339",
+    "text": "Please make checks payable to: East Repair Inc.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "35.png"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "ead75c43a7ac9a6e7e688bfb4bab95b8",
+    "text": "Please make checks payable to: East Repair Inc.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "35.png"
+    }
+  }
+]

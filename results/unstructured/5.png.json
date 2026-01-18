@@ -1,0 +1,136 @@
+[
+  {
+    "type": "Title",
+    "element_id": "49423c87243d22d904be8e268641ecaf",
+    "text": "INVOICE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "5.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "f7be18cec8b34052b7d0be0a2453a7b2",
+    "text": "ISSUED TO:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "5.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "1c50b2e0699d4a02a2d025dcd668f6ec",
+    "text": "Richard Sanchez",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f7be18cec8b34052b7d0be0a2453a7b2",
+      "filename": "5.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "aba46b786a382df90c5d569e35195ad2",
+    "text": "Thynk Unlimited",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f7be18cec8b34052b7d0be0a2453a7b2",
+      "filename": "5.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fe977084f53eb1fc436d4c202fa464a9",
+    "text": "123 Anywhere St., Any City",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "f7be18cec8b34052b7d0be0a2453a7b2",
+      "filename": "5.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "3d4ff1c0f1ddc758df7ec9769d7d6afa",
+    "text": "PAY TO:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "5.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "d19f2d93039cbbd932a392f1b1090376",
+    "text": "Borcele Bank Account Name: Adeline Palmerston Account No.: 0123 4567 8901",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "5.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "aac853560bc89a87024d022345a3cdd1",
+    "text": "INVOICE NO: 01234 DATE: 11.02.2030 DUE DATE: 11.03.2030",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "5.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "bfac56c51e58bba5b360d4e9226bc999",
+    "text": "DESCRIPTION UNIT PRICE QTY TOTAL Brand consultation 100 $100 logo design 100 $100 Website design 100 $100 Social media templates 100 $100 Brand photography 100 $100 Brand guide 100 $100 SUBTOTAL $400 Tax 10% TOTAL $440",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>DESCRIPTION</th><th>UNIT PRICE</th><th>QTY</th><th>TOTAL</th></tr></thead><tbody><tr><td>Brand consultation</td><td>100</td><td></td><td>$100</td></tr><tr><td>logo design</td><td>100</td><td></td><td>$100</td></tr><tr><td>Website design</td><td>100</td><td></td><td>$100</td></tr><tr><td>Social media templates</td><td>100</td><td></td><td>$100</td></tr><tr><td>Brand photography</td><td>100</td><td></td><td>$100</td></tr><tr><td>Brand guide</td><td>100</td><td></td><td>$100</td></tr><tr><td rowspan=\"3\">SUBTOTAL</td><td></td><td></td><td>$400</td></tr><tr><td></td><td>Tax</td><td>10%</td></tr><tr><td></td><td>TOTAL</td><td>$440</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "5.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "451b6b3a66e7add7aa8368cc553f0862",
+    "text": "A B",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "5.png"
+    }
+  }
+]

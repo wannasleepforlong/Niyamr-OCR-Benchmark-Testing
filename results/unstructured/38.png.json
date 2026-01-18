@@ -1,0 +1,523 @@
+[
+  {
+    "type": "Title",
+    "element_id": "0774c35e83b1fe20c7d0d0bf24cf8686",
+    "text": "Zetran Corporation",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "f69b31a28b39052e0b890ef3b102e4bf",
+    "text": "GSTIN: 123456789321456",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e2831103d1e4dae8f673cf419999c855",
+    "text": "123456789321456",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "ed856eb6f9f2a2f5602eafd9086f5b45",
+    "text": "zetran",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "68f618572d41410896ddb3269f0c99e3",
+    "text": "GSTIN:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "788720c21e39f684af575e9faf23ae94",
+    "text": "Bill to",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c2e9f85aed3b818f59606a106fc2cd61",
+    "text": "Rakesh Enterprises Address: 2nd Floor, 12th Main Road, Sector 6,Mysore, Karnataka, 570001",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "788720c21e39f684af575e9faf23ae94",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5189761df4493ce4f67f0fb11c888596",
+    "text": "GSTIN:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "788720c21e39f684af575e9faf23ae94",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f33c4468df40c4a1fb88fad1a851a843",
+    "text": "123456789321456",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "788720c21e39f684af575e9faf23ae94",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "714dc03aebab4c136d6b2083fb5baa5e",
+    "text": "Shipping to",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "0bfcf94e2c5ad0dfd0be627f73bfc269",
+    "text": "Rakesh Enterprises Address: 2nd Floor, 12th Main Road, Sector 6,Mysore,",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "714dc03aebab4c136d6b2083fb5baa5e",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "629aec3970c67c1a2c7142281629f53d",
+    "text": "Karnataka,",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "714dc03aebab4c136d6b2083fb5baa5e",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fc76b14a4c44c5a80971ac8b50a6fc02",
+    "text": "570001",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "714dc03aebab4c136d6b2083fb5baa5e",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5cc540a14b38f6fda96ed866dfc8960a",
+    "text": "GSTIN:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "714dc03aebab4c136d6b2083fb5baa5e",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "6fd4946e65a1fe9bf3886b7b495086cd",
+    "text": "123456789321456",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "714dc03aebab4c136d6b2083fb5baa5e",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "c4e7e79c1a660ca49807cba0777117c4",
+    "text": "Additional Details",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "a3072348f185f837cde4aa92d47db910",
+    "text": "PO Bill No: 9751 E-way Bill No: 0845 6845 2013 Vehicle No: TN-38-AY-5143",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "581b54aca0a18434e7a2a9d3b66ed66c",
+    "text": "PO Bill No:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d67b799b201195c3aabf9033268fd95e",
+    "text": "E-way Bill No:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5d44852a3c20326801fed3bd42ee35e0",
+    "text": "0845 6845 2013",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "85b72fb838c6f3998041e86e0454c0e1",
+    "text": "Vehicle No:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "4c4267ec0c87db0630bfcaaa47b0450c",
+    "text": "TN-38-AY-5143",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "d073cde65a2f1148c775a9362948fc69",
+    "text": "Washing Machine - 6.2KG Samsung 845011 1 213,290 1300 23922 214382 Fully Automatic pcs 10% 18% Refridgerator - 198L Direct Cool Single 29033919 1 5,990 21500 22878.2 17,368.2 3 Door 4 Star pcs 10% 18%",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th></th><th>Item Description</th><th>HSN</th><th>Qty</th><th>Item Rate</th><th>Discount</th><th>Tax</th><th></th></tr></thead><tbody><tr><td>9</td><td>Washing Machine - 6.2KG Samsung Fully Automatic</td><td>845011</td><td>1 pes</td><td>%13,290</td><td>%1300 10%</td><td>2392.2 18%</td><td>4,3822</td></tr><tr><td></td><td>Refridgerator - 198L Direct Cool Single Door 4 Star</td><td>29033919</td><td>1 pcs</td><td>%15,990</td><td>%1500 10%</td><td>2878.2 18%</td><td>17,368.2</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "c0b11dadf1f991432f2d7714618ee3ef",
+    "text": "Bank Details",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "d568f89a33fd5bfdd505946a643815e9",
+    "text": "Account Number: 123455667788990 IFSC code: SBIN0000811 Bank & Branch: State Bank of India, AVANIGADDA",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "0c30c7214006e21010d71011d23f440b",
+    "text": "[=;",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "1d3635bad00d748c8354a7dde06e061b",
+    "text": "Scan & Pay",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "492efd3d377756bf79768fa5f0e08ba5",
+    "text": "prasathupi@paytm",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1d3635bad00d748c8354a7dde06e061b",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "975803851bcccab5a16633df82e21960",
+    "text": "Scan with your payment to make payment",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1d3635bad00d748c8354a7dde06e061b",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "379e2f940f5880afc0bcaccee0328676",
+    "text": "Terms & Notes",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "3a607ee46b6ca7566e00a3de2a9d86a1",
+    "text": "Return and replace of order is vaild only within 7 days",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "379e2f940f5880afc0bcaccee0328676",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "282e0cbd7ce99f3401e234df10eae44e",
+    "text": "Shipping Details : \u00a5 500.00 Total Amount : \u00a532,250.4",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "b29ae86befe036216617509ba7750319",
+    "text": "",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "FigureCaption",
+    "element_id": "fa4a1595399fa4c5faa142750ada6fb1",
+    "text": "Authorised Signature",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "b744ec9521b1669e9906861c545f3bd3",
+    "text": "Declaration",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "f246ada2acb8082dfa0105c9f993d8e2",
+    "text": "Happy Shopping!! Demo and Installation will be done within aday.",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "b744ec9521b1669e9906861c545f3bd3",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "104c6c48400271b07d01d382795954a0",
+    "text": "Powered by",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "b744ec9521b1669e9906861c545f3bd3",
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "533e2f554439928d5e2c6787fd7ca814",
+    "text": "",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "a00450e44423739b250c8c2aadc3b10d",
+    "text": "myBooks",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "38.png"
+    }
+  }
+]

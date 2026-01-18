@@ -1,0 +1,244 @@
+[
+  {
+    "type": "Image",
+    "element_id": "2ad36afe03c795e6201c578b1d3c3c59",
+    "text": "HSBC \u00bb UK",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "caf9a9697c4fda3c1fa1fd24ac7d5d0b",
+    "text": "Mr Toby Grant Flat 2 27 Argyll Road London W38 7DA",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "1abd1e3a371a0d6a4ff81a215d53153a",
+    "text": "( TR L",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e82871b899db8d17521c87f4cd5061a9",
+    "text": "Contact tel see reverse for call times Text phone 03457 125 563 used by deaf or speech impaired customers www.hsbe.co.uk",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "3592364ba72e4e4af1eaa86860e70106",
+    "text": "Your Statement",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "bc7e8fd9ff415e354612c6015d72af10",
+    "text": "Account Summary Opening Balance 0.57 Payments In 3,142.37 Payments Out 1,003.10 Closing Balance 2,139.27 Arranged Overdraft Limit 0.00",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>Account Summary</th><th></th></tr></thead><tbody><tr><td>Opening Balance</td><td>0.57</td></tr><tr><td>Payments In</td><td>3,142.37</td></tr><tr><td>Payments Out</td><td>1,003.10</td></tr><tr><td>Closing Balance</td><td>2,139.27</td></tr><tr><td>Arranged Overdraft Limit</td><td>0.00</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "3592364ba72e4e4af1eaa86860e70106",
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "04363f53c5149389cff68a3e24687de2",
+    "text": "25 November to 2 December 2023",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "3592364ba72e4e4af1eaa86860e70106",
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c63f8a5ba604ea3fd23f551b0bafd50d",
+    "text": "Account name",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "3592364ba72e4e4af1eaa86860e70106",
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "2c8123cb384cfcd09f9b0f1652ae645a",
+    "text": "Account name",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fc28cb797825f7120f080598c759da85",
+    "text": "Mr Toby Grant",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "2c8123cb384cfcd09f9b0f1652ae645a",
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "3095fa654ec95564215ec0430be0a663",
+    "text": "International Bank Account Number GB24HBUK408913829263",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "2c8123cb384cfcd09f9b0f1652ae645a",
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fd90d244ac492fc6c16eb21f9e63e28c",
+    "text": "Branch Identifier Code HBUKGB4195W",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "2c8123cb384cfcd09f9b0f1652ae645a",
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "83aa1b63f59b4a4297c9dc41b4e047e3",
+    "text": "Sortcode Account Number Sheet Number 40-25-01 74329263 16",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8088458266b200aaf2f96b9a51ba4060",
+    "text": "Sortcode",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "65f1f05041734b4e4c09414a0be14a0f",
+    "text": "Sheet Number",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "96aec2b81edf0d7de69e07975bc90e7b",
+    "text": "40-25-01",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "0f8ac5bb84b037b2dfb25ef9b4852ee8",
+    "text": "74329263",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "b76520ab78b78ddd08f58dd49704869e",
+    "text": "Your Bank Account details Date Payment type and details Paid out Paid in Balance 24 Nov 3 BALANCE BROUGHT FORWARD 0.57 25 Nov CR Transfer 2.212.14 p 22121 2. 26 Nov BP Telephone Bill Payment MASTERCARD 60.00 152,71 23 27 Nov BP DHL delivery services 30.50 122,71 28 Dec 23 CR Cheque Deposit 425.23 29 Nov 23 CR Jessica George 500.00 BP Shell 2-4 NEW CROSS ROAD 202.34 27.76 BP Pizza Union Hoxton 15.13 27.76 30 Dec 2 23 BP Uber 28.90 1.53 01 Dec 23 BP British Gas Payment MASTERCARD 659.23 17.27 02 Dec 23 BP Costa Cofee 7.00 10.27 BALANCE CARRIED FORWARD 2,139.27",
+    "metadata": {
+      "text_as_html": "<table><thead></thead><tbody><tr><td rowspan=\"2\">Your Bank Date 24 Nov 23</td><td colspan=\"2\">Account details Payment type and details</td><td>Paid out</td><td rowspan=\"2\">Paid in</td><td rowspan=\"2\">Balance 0.57</td></tr><tr><td></td><td>BALANCE BROUGHT</td><td>FORWARD</td></tr><tr><td>25 Nov 23</td><td>CR</td><td>Transfer</td><td></td><td>2.212.14</td><td>2.212.71</td></tr><tr><td>26 Nov 23</td><td>BP</td><td>Telephone Bill Payment</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>MASTERCARD</td><td>60.00</td><td></td><td>\u2014 w o \u2014 9</td></tr><tr><td>27 Nov 23</td><td>BP</td><td>DHL delivery services</td><td>30.50</td><td></td><td>I~ I =</td></tr><tr><td>28 Dec 23</td><td>CR</td><td>Cheque Deposit</td><td></td><td>425.23</td><td></td></tr><tr><td rowspan=\"4\">29 Nov 23</td><td>CR</td><td>Jessica</td><td></td><td>500.00</td><td></td></tr><tr><td>BP</td><td>George Shell 2-4 NEW CROSS ROAD</td><td>[ w v</td><td></td><td>27.76</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>BP</td><td>Pizza Union Hoxton</td><td>\u2014 \u2014</td><td></td><td>27.76</td></tr><tr><td>30 Dec 23</td><td>BP</td><td>Uber</td><td>o x 2 =]</td><td></td><td>1.53</td></tr><tr><td rowspan=\"2\">01 Dec 23</td><td>BP</td><td>British Gas Payment</td><td></td><td></td><td></td></tr><tr><td></td><td>MASTERCARD</td><td>659.23</td><td></td><td>17.27</td></tr><tr><td rowspan=\"2\">02 Dec 23</td><td>BP</td><td>Costa Cofee</td><td>7.00</td><td></td><td>10.27</td></tr><tr><td></td><td>BALANCE CARRIED</td><td>FORWARD</td><td></td><td>2,139.27</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "20.png"
+    }
+  }
+]

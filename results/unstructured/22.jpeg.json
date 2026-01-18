@@ -1,0 +1,43 @@
+[
+  {
+    "type": "Title",
+    "element_id": "2f4c8596b72544028d106df5f03e48ca",
+    "text": "Superanket",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "22.jpeg"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "571ef507ae3db4697797562a77613864",
+    "text": "APPLE BANANA 1.50 1.00 ORANGE 1.20 PEAR 0.75 GRAPES 3.00 BLUEBERRY STRAWBERRY 2.00 2.50 1.80 WATERMELON 4.50 LEMON RASPBERRY 3.00 0.60 MILK 1.50 CHEESE 2.80 S o YOGURT 1.20 TOTAL 27.35 CASH 30.00 CHANGE 2.65",
+    "metadata": {
+      "text_as_html": "<table><tbody><tr><td>N</td><td>APPLE</td><td></td><td></td></tr><tr><td></td><td>BANANA</td><td></td><td></td></tr><tr><td>R</td><td>ORANGE</td><td></td><td></td></tr><tr><td>N</td><td>PEAR</td><td></td><td></td></tr><tr><td></td><td>GRAPES</td><td></td><td></td></tr><tr><td></td><td>STRAWBERRY</td><td></td><td></td></tr><tr><td></td><td>BLUEBERRY</td><td></td><td></td></tr><tr><td></td><td>KIWI</td><td></td><td></td></tr><tr><td></td><td>WATERMELON</td><td></td><td></td></tr><tr><td></td><td>LEMON</td><td></td><td></td></tr><tr><td>[N</td><td>RASPBERRY</td><td></td><td></td></tr><tr><td></td><td>MILK</td><td></td><td></td></tr><tr><td></td><td>CHEESE</td><td></td><td></td></tr><tr><td></td><td>YOGURT</td><td>Lo</td><td>1.20</td></tr><tr><td></td><td>TOTAL</td><td></td><td>27.35</td></tr><tr><td></td><td>CASH</td><td></td><td>30.00</td></tr><tr><td></td><td>CHANGE</td><td></td><td>2.65</td></tr></tbody></table>",
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "2f4c8596b72544028d106df5f03e48ca",
+      "filename": "22.jpeg"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "570d4985fd9685eff537fac4a1bef8ae",
+    "text": "78 0 2",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "22.jpeg"
+    }
+  }
+]

@@ -1,0 +1,318 @@
+[
+  {
+    "type": "Title",
+    "element_id": "9cb7ed57c67bd5ae3c53bbca1591d823",
+    "text": "FINANCE BANK",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d0a72d3904c75e7a651e82a0ace86d30",
+    "text": "0987 Second Street, Austin, TX 12345-6789 1-000-222-3456",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "9cb7ed57c67bd5ae3c53bbca1591d823",
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ddadca7942dae47b8d7a47ea35794c1f",
+    "text": "Photography Business, LLC Mr. Bean Lasso 123 Abraham Street Austin City, Tx 12345-6789 111-222-3333",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "9cb7ed57c67bd5ae3c53bbca1591d823",
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "954b92b88e72997c1ba8113ed868fdbb",
+    "text": "111-222-3333",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "9cb7ed57c67bd5ae3c53bbca1591d823",
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "eb339cddcb66b0ec28aa3d4a2398c7c1",
+    "text": "Account Name: Photography Business, LLC Account Number: 0000000098765 Account Type: Checking Statement Period: 06/01/2022 to 06/30/2022",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "0252541bd0ac6aee514c7ba5d89635ac",
+    "text": "Photography Business, LLC 0000000098765",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "cf0414b8cda1881f9254c081050c885b",
+    "text": "Account Name:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "97d007205cbe715aa36c084d2bf2a7f3",
+    "text": "0000000098765",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fa993d5021606550093a02437683bb2f",
+    "text": "Account Number:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9135a9f617b9f2dd24a7b5027edf7fa3",
+    "text": "Account Type:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7de09d24fb5c38d0bd46a17e6c937f54",
+    "text": "Checking",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5da52c13f3fe28c2aec897233456b258",
+    "text": "Statement Period:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "81654d51277201794738a0dbe93712ae",
+    "text": "06/01/2022 to 06/30/2022",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "c3e6f5079a80cb7d1b2f0bf9add21ca6",
+    "text": "ACCOUNT SUMMARY",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "b61914694d820c33e3525cc92d875fa0",
+    "text": "Balance on June 1: $34,572.23 Total money in: $12,193.75 $ 9,254.52 Total money out: Balance on June 30: $37,511.46",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "836334914b6f0ff3d59d6794ec24d6a2",
+    "text": "$34,572.23",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "eaa5a418396188b0c02fd9c56843829f",
+    "text": "Balance on June 1:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fd2d916155f121834e9ef507827c1531",
+    "text": "Total money in:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ff8fa5968041f462adddb70d2906d228",
+    "text": "$ 9,254.52",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e8166bdc201bf34bbede08649deee54f",
+    "text": "Total money out:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "bcbaf7fb17f7ad855076823e00aab6d8",
+    "text": "$37,511.46",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "06742064b388c999943789e79084bf89",
+    "text": "Balance on June 30:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "986e2278c940c85b829fcfc329e092c8",
+    "text": "DATE DESCRIPTION WITHDRAWAL DEPOSIT BALANCE Previous Balance 34,572.23 06/01 Rent Bill 670.00 33,902.23 Check No. 3456 740.00 06/03 Payment from Nala Spencer 34,642.23 06/08 Electric Bill 347.85 34,294.38 06/13 Phone Bill 75.45 34,218.93 06/15 Deposit 7,245.00 41,463.93 Debit Transaction 06/18 339.96 41,123.97 Photography Tools Warehouse 06/24 Deposit 3,255.00 44,378.97 06/25 Internet Bill 88.88 44,290.09 Check No. 0231 06/28 935.00 45,225.09 Payment from Kyubi Tayler 06/29 Payroll Run 6,493.65 38,731.44 Debit Transaction 06/30 1,234.98 37,496.46 Picture Perfect Equipments 06/30 Interest Earned 18.75 37,515.21 06/30 Withholding Tax 3.75 37,511.46",
+    "metadata": {
+      "text_as_html": "<table><thead></thead><tbody><tr><td rowspan=\"2\">DATE</td><td>DESCRIPTION</td><td>WITHDRAWAL</td><td>DEPOSIT</td><td>BALANCE</td></tr><tr><td>Previous Balance</td><td></td><td></td><td>34,572.23</td></tr><tr><td>06/01</td><td>Rent Bill</td><td>670.00</td><td></td><td>33,902.23</td></tr><tr><td>06/03</td><td>Check No. 3456 Payment from Nala Spencer</td><td></td><td>740.00</td><td>34,642.23</td></tr><tr><td>06/08</td><td>Electric Bill</td><td>347.85</td><td></td><td>34,294.38</td></tr><tr><td>06/13</td><td>Phone Bill</td><td>75.45</td><td></td><td>34,218.93</td></tr><tr><td>06/15</td><td>Deposit</td><td></td><td>7,245.00</td><td>41,463.93</td></tr><tr><td>06/18</td><td>Debit Transaction Photography Tools Warehouse</td><td>339.96</td><td></td><td>41,123.97</td></tr><tr><td>06/24</td><td>Deposit</td><td></td><td>3,255.00</td><td>44,378.97</td></tr><tr><td>06/25</td><td>Internet Bill</td><td>88.88</td><td></td><td>44,290.09</td></tr><tr><td>06/28</td><td>Check No. 0231 Payment from Kyubi Tayler</td><td></td><td>935.00</td><td>45,225.09</td></tr><tr><td>06/29</td><td>Payroll Run</td><td>6,493.65</td><td></td><td>38,731.44</td></tr><tr><td>06/30</td><td>Debit Transaction Picture Perfect Equipments</td><td>1,234.98</td><td></td><td>37,496.46</td></tr><tr><td>06/30</td><td>Interest Earned</td><td></td><td>18.75</td><td>37,515.21</td></tr><tr><td rowspan=\"2\">06/30</td><td>Withholding Tax</td><td>3.75</td><td></td><td>37,511.46</td></tr><tr><td>Ending Balance</td><td></td><td></td><td>51</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "b2796c7ce5d886879f8cb0742363ad3a",
+    "text": "FI ATE NCE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "15.png"
+    }
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "type": "Image",
+    "element_id": "3e33adfc45e2d0a6649aa7948dac1e9d",
+    "text": "e",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "30.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "376a2e6c0e656c6148df3c595e6d2fde",
+    "text": "Quest Provider",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "30.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8942630217e65ec7383849dc9d727aef",
+    "text": "3150 McGavock Pk, Nashville, Tennessee, 37214, US (555) 555-5555 | hello@questprovider.com",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "376a2e6c0e656c6148df3c595e6d2fde",
+      "filename": "30.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "cd2873f95949c4a6480a4d9869b816ec",
+    "text": "RECIPIENT:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "30.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "e739d9e736c83afedf87c974eb642d87",
+    "text": "Bob Jones",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "30.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "2ef4b04793934df21d97225532aad6a1",
+    "text": "1 Titans Way Nashville, Tennessee 37213",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e739d9e736c83afedf87c974eb642d87",
+      "filename": "30.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "471fddcdd7e883ffcfc6df54dc2fa45a",
+    "text": "Invoice #1052 | Issued 2024-02-19 Due 2024-03-19 Total $146.90 T su0]",
+    "metadata": {
+      "text_as_html": "<table><tbody><tr><td>Invoice #1052</td><td>|</td></tr><tr><td>Issued</td><td>2024-02-19</td></tr><tr><td>Due</td><td>2024-03-19</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "e739d9e736c83afedf87c974eb642d87",
+      "filename": "30.png"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "612ad3cc972fd3e66d872bb87647d59e",
+    "text": "For Services Rendered",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "30.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "d13cfcf45a427c47b73bacdf173ef8cb",
+    "text": "PRODUCT / SERVICE DESCRIPTION Qry. UNIT TOTAL PRICE Lawn Care - Standard Standard lawn care and maintenance. 90.00 $90.00 Service Inspection, mow, and edge. Weekly service. Lawn Care - Silver Add trim, weed removal, fertilizer (as 40.00 $40.00 Tier Addition needed), and inspection. Thanks for your business! Subtotal $130.00 Tax Rate $16.90 (13%) Total $146.90",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>PRODUCT / SERVICE</th><th>DESCRIPTION</th><th>Qry.</th><th>UNIT PRICE</th><th>TOT.</th></tr></thead><tbody><tr><td>Lawn Care - Standard Service</td><td>Standard lawn care and maintenance. Inspection, mow, and edge. Weekly service.</td><td></td><td>90.00</td><td>$90.00</td></tr><tr><td>Lawn Care - Silver Tier Addition</td><td>Add trim, weed removal, fertilizer (as needed), and inspection.</td><td></td><td>40.00</td><td>$40.00</td></tr><tr><td rowspan=\"3\">Thanks for your business!</td><td>Subtotal</td><td></td><td></td><td>$130.00</td></tr><tr><td>Tax Rate (13%)</td><td></td><td></td><td>$16.90</td></tr><tr><td>Total</td><td></td><td></td><td>$146.90</td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "612ad3cc972fd3e66d872bb87647d59e",
+      "filename": "30.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "31f668ecfbcd31950fbc590bb9fc93db",
+    "text": "POWERED BY \u00a9 JOBBER",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "30.png"
+    }
+  }
+]

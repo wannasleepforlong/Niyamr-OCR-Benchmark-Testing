@@ -1,0 +1,354 @@
+[
+  {
+    "type": "Title",
+    "element_id": "94497b2f1437174b0c0940ce8a48687d",
+    "text": "INVOICE",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "ace6a872374ba8380f6bcd9056243e0a",
+    "text": "o ELLINGTON W0 0D DECOR",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "17146caab3ff7354042b30864e096c67",
+    "text": "Ellington Wood Decor, 36 Terrick Rd, Ellington PE18 2NT, United Kingdom",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9b827c4acfc7698c2be8a9169c01a966",
+    "text": "BILL TO",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "3d96565afdb188ff80f26a2dadc9cfab",
+    "text": "Your client Invoice No.: 042022 11 Beech Dr Issue date: 30/04/2022 Ellington Due date: 14/05/2022 NE61 5EU United Kingdom Reference: 042022",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "FormKeysValues",
+    "element_id": "544015a350c78e32f650648e27796aea",
+    "text": "Invoice No.: 042022 Issue date: 30/04/2022 Due date: 14/05/2022 Reference: 042022",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "42fd0485a0e2be947406736a3219fa68",
+    "text": "042022",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5f630bc32380e865dba89a8b181f5a5d",
+    "text": "Invoice No.:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7f74f5db1663be160a1328bb51eaa2f8",
+    "text": "Your client",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "4524549107160fca9b1d4bef38d09819",
+    "text": "30/04/2022",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "2504fe1582b84908e4eed12f4ce87336",
+    "text": "Issue date:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fd7d57b005fa9f3e2f79efceb679287e",
+    "text": "11 Beech Dr",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "22dcca50e2283e3441904957f6861f6b",
+    "text": "Due date:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fadcfe375d06b4ac5d34976d92a5d49e",
+    "text": "14/05/2022",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "809e11297bcfd1ed7b7dd39cbf4d94d3",
+    "text": "NE61 5EU",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8931089402be8caf02edced028a0c75c",
+    "text": "United Kingdom",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e52ec9f2eae9aa68a9e26285eb534507",
+    "text": "Reference:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "40aa92788c608a1f26ccb5897a1f4bd3",
+    "text": "042022",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "0e5a078e786910e2e3667531ea0ba900",
+    "text": "DESCRIPTION QUANTITY UNIT PRICE (\u00a3) AMOUNT (\u00a3) Sample service 400.00 400.00 Sample wood decoration service Sample service 1 200.00 200.00 Sample wood decoration service 1",
+    "metadata": {
+      "text_as_html": "<table><thead><tr><th>DESCRIPTION</th><th>QUANTITY</th><th>UNIT PRICE (\u00a3)</th><th>AMOUNT (\u00a3)</th></tr></thead><tbody><tr><td>Sample service</td><td></td><td>400.00</td><td>400.00</td></tr><tr><td>Sample wood decoration service</td><td></td><td></td><td></td></tr><tr><td>Sample service 1</td><td></td><td>200.00</td><td>200.00</td></tr><tr><td>Sample wood decoration service 1</td><td></td><td></td><td></td></tr></tbody></table>",
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fc33dcf4399f84e74aadd8c1601f09d0",
+    "text": "TOTAL (GBP):",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "697b35989e9c9a4e463e4d14a30faabb",
+    "text": "TOTAL DUE (GBP)",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "dd9000dfcb6bacacf8c43d5bbbae3e43",
+    "text": "\u00a3600.00",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8172c27252b31023cdc8fae5c3b525c9",
+    "text": "\u00a36",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8eb556a940a99e44e74ad44b44bc65fd",
+    "text": "Issued by, signature:",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "dc34e5c61f7c8fb5d97ed3ef3ba56b85",
+    "text": "Wood",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "7e390def0b943508e3e593ae55585e65",
+    "text": "Decor",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "0b98c8bf1f2445f6256554a4a848f824",
+    "text": "Ellington Wood Decor, 36 Terrick Rd, Ellington PE18 2NT, United Kingdom Email: email@yourbusinessname.co.uk",
+    "metadata": {
+      "filetype": "image/png",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "19.png"
+    }
+  }
+]

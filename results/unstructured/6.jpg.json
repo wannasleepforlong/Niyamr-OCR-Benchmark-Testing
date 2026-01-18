@@ -1,0 +1,881 @@
+[
+  {
+    "type": "Title",
+    "element_id": "95dee6382d96db8af8cbca87284cc4b5",
+    "text": "BANK STATEMENT TEMPLATE",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "cec523c3dfef16d083e2c3585ecd4409",
+    "text": "1 THIS FIRST BANK",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "5ce170b4ad6266a759fc513e5725d0ad",
+    "text": "MANDARIN BRANCH",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "cec523c3dfef16d083e2c3585ecd4409",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "4a08b34887a1a84f0729219bf7a4fd52",
+    "text": "4444 THIS STREET ANYTOWN, STATE 00000-0000",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "cec523c3dfef16d083e2c3585ecd4409",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+    "text": "FIRST CHOICE ACCOUNT",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5192bd7761ddde94ca9c85d35f19d91f",
+    "text": "CUSTOMER SERVICE 24 HOURS A DAY, 888-000-0000",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "ec4b613d5f5c2ebd80b63ad8c2a13af0",
+    "text": "ACCOUNT",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "9a547161e4978d139d18ca3e74a25a86",
+    "text": "JOHN Q. CUSTOMER 1234 MAIN STREET",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "547d5c262b27cb18481d0bf5aacc1385",
+    "text": "12345-678910",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "3d3ba5f5f94c692c8458a0dfc8b9a67e",
+    "text": "STATEMENT PERIOD",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "1162ec2b7694cf342cc99a10aa45295a",
+    "text": "ANYTOWN, STATE 00000-0000",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "b8212b56d42409462323d42684169c29",
+    "text": "1-1-2000 TO 2-1-2000",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "68041c3feeb794564e712f008d9cab78",
+    "text": "THANK YOU FOR BANKING WITH THISFIRST",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "e05206ff5ab0aa9c25d49aeb644ab44d",
+    "text": "SUMMARY OF YOUR ACCOUNTS",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "52aeae3ab32ff33406fce4aa0744232f",
+    "text": "CHECKING",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "f27d5fd2185c6f89d5ec5b0d1932fa7e",
+    "text": "SAVINGS",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "e831b69ebcbdf332f42a03d314678a9e",
+    "text": "BEGINNING BALANCE",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "a0cf9ebf6fbb662cd987ba8567208c9b",
+    "text": "DEPOSITS",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "ce04b64fb4e1145d6c9a7bf74c0a2edc",
+    "text": "WITHDRAWALS",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "74940bebe930809d6334312e5e1e9f87",
+    "text": "SERVICE CHARGES/FEES ENDING BALANCE",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "c30e02196dbb47f34bc43a1f708c7896",
+    "text": "MIN BAL ON 2-1-00",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "c5aefa9834a722f7f6af237f6764027c",
+    "text": "500.000",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "26468e9caad9d4d262acb3d079a4e4a8",
+    "text": "538.68",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "9103140e0455d457ca591de6fac7ec6c",
+    "text": "629.73",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "b93fec8ec848111e8c3c39f221f72ffd",
+    "text": "6.00",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "a2b871b530e0834d2ebca361dcb0c453",
+    "text": "794.57",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "3e4bc64923e33347fc12fc5d341a49e4",
+    "text": "54.87",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "2543aaa171d909f177c7361732a96999",
+    "text": "CHECKING ACTIVITY",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "9915a89dbc08bb48938a2c1164cebe98",
+    "text": "DEPOSITS POSTED",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "aef85cb5ee1c05527c1923c755d52ffa",
+    "text": "1-05",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "f55845839e5e8959b195927e3000c2f8",
+    "text": "1-15",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "2f8dfd41a52b30c15103400e007c8f67",
+    "text": "AMOUNT",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "83add4df479e989b9f7d7008756e886e",
+    "text": "230.66",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "ac1b140df1aa1290f18a44e4a1b971dc",
+    "text": "765.50",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "b5696646ab76b063eac9b5681aaf09d3",
+    "text": "DESCRIPTION",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "40a5d9832405611717dbdfb408d82c82",
+    "text": "DEPOSIT",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "fa40a65986ce3ca9d1f9c86620ce371f",
+    "text": "DEPOSIT",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "1f3e958cc8e35c2cf551745b9d905e95",
+    "text": "WITHDRAWALS CKNO",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "3fae2cbdf0f6050ecb2eb8bf6b5bbcf2",
+    "text": "PAID",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "fc669eef264bc873915cb2697afa7d98",
+    "text": "106",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "74543117de88e306e8d653dadd581fdb",
+    "text": "1-16",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "11e5c5e028c8037b75a18e91a6c35285",
+    "text": "107",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "73168e4bd1b5bcd1dd641d449c7123be",
+    "text": "1-24",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "51460312bd7cb3b733d3333873aae429",
+    "text": "108",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "2b4725acbb801da028b376dc005f3fcf",
+    "text": "1-26",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "daca904830adf012f47a256bd2cb23d8",
+    "text": "POSTED",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "0426cb8ffcdcfcfee0dc07cde4458f1c",
+    "text": "AMOUNT",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "57a8cc7de599626b2f248d0cc13ebb14",
+    "text": "1-21",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "e295c933396fce0dc8e628580742da42",
+    "text": "40.00",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "a20e0a5b68b98c73c120f7cd0acdb76c",
+    "text": "1-22",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "55457db0f018d65986bfd08a39f65aea",
+    "text": "20.00",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "6e30ed4b43c7b96cd997841fe1961698",
+    "text": "CHECKING SERVICES CHARGE AND FEE SUMMARY",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "308c67a2f1e8e25928441ef916ad9091",
+    "text": "AMOUNT",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "80191a42b628a4aa4eb96ab0c43a4316",
+    "text": "DESCRIPTION",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "f2f20dc864a8060d660e77197a5a3425",
+    "text": "6.00",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "613e0e8e0715ad0649a55900e9b561fd",
+    "text": "MONTHLY SERVICE CHARGE",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "36ef7b56cb8fb5803ef6c28f0a54b0d0",
+    "text": "AMOUNT",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "baf44fe3c1bd5ea9ab8d901da99d5c09",
+    "text": "632.75",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "36aed79c864754dbb8e85599f3eac33e",
+    "text": "35.98",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "bcae1d3b86dd2032bdddb5dfbc3ec889",
+    "text": "72.43",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "c00d73b4de4eaaef063c4757d856c9b8",
+    "text": "DESCRIPTION",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "3551d749845a0d59467c2a15e0ce90ec",
+    "text": "ATM WITHDRAWAL",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "a7d59cc25067e507dd384179a3dc8d87",
+    "text": "ATM WITHDRAWAL",
+    "metadata": {
+      "filetype": "image/jpeg",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "parent_id": "1c9f6cc434f23ac3d1d3d609767844b0",
+      "filename": "6.jpg"
+    }
+  }
+]
