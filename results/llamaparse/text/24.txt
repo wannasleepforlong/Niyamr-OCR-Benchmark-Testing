@@ -1,0 +1,18 @@
+COMMERCIAL  enerpize
+INVOICE
+
+
+Vendor/Exporter:                         Date of Shipment:
+Cosignee                                 Country of Origin:
+Invoice Number                           Importer:
+Letter of Credit Number:                 Currency:
+
+Transportation:             Number of Packages:            Total Invoice:
+To:                         Net Weight:
+Frome:                      Gross Weight:
+
+Description                 Price        Weight    Qty     Total Price
+
+Car Tyres                   $25          $25       1       $25.00
+
+Engine Oil                  $50          $50       1       $50.00

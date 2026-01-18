@@ -1,0 +1,48 @@
+                                                                                       INV-000125
+
+zetran Zetran Corporation                                                                Date : 12-May-2021
+           GSTIN: 123456789321456
+
+Bill to                            Shipping to                           Additional Details
+Rakesh Enterprises                  Rakesh Enterprises                   PO Bill No: 9751
+Address: 2nd Floor, 12th Main       Address: 2nd Floor, 12th Main        E-way Bill No: 0845 6845 2013
+Road, Sector 6,Mysore,              Road, Sector 6,Mysore,               Vehicle No: TN-38-AY-5143
+Karnataka, 570001                   Karnataka, 570001
+GSTIN: 123456789321456              GSTIN: 123456789321456
+
+           Item Description         HSN           Qty         Item Rate  Discount      Tax          Amount
+
+           Washing Machine -                                                                        714,382.2
+           6.2KG Samsung            845011      1             713,290         ζ1300    2392.2
+           Fully Automatic                     pcs                              10%    18%
+           Refridgerator - 198L     29033919    1             715,990         71500    7 2878.2     717,368.2
+           Direct Cool Single
+           Door 4 Star                         pcs                              10%    18%
+
+
+
+
+                                 Total    2       29,280  2,800 75,270.4  731,750.4
+
+Bank Details                                              Shipping Details :    7500.00
+Account Number:   123455667788990
+IFSC code:        SBIN0000811                             Total Amount :        32,250.4
+Bank & Branch:     State Bank of India, AVANIGADDA
+                   Scan & Pay
+                   prasathupi@paytm
+                   Scan with your
+                   payment to make
+                   payment                                                      Authorised Signature
+
+Terms & Notes
+Return and replace of order is vaild only
+within 7 days
+
+
+Declaration
+Happy Shopping!!
+Demo and Installation will be done within
+a day.                                   Powered bymyBooks
+
+No.12, Market street, N.G.O. Colony      Mobile: 9876543210
+Adambakkam, Chennai, Tamil Nadu 600088   Phone: 9876543210 Website: www.zetran.com

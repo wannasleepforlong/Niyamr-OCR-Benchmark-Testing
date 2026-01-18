@@ -1,0 +1,32 @@
+Sample bank statement
+
+
+
+                             21 August 2025              Page 1 of 2
+
+  Document requested by:     Your Account
+  JANE SMITH                 Sort Code          XX-XX-XX
+  123 STREET ST,
+  CITY AO OAA                Account Number     XXXXXXXXX
+
+
+    (Address last updated 13 September 2024)
+
+    CURRENT ACCOUNT                                1 July 2025 to 31 July 2025
+
+  Money In              £3,765.20                 Balance on 1 July 2025    £2,350.12
+  Money Out             £2,154.30                 Balance on 31 July 2025   £3961.02
+
+   Transactions
+
+   Date        Description                  Type   Money In (£)  Money Out (£)  Balance
+   02 July 25  Pay                          PAY    1237.40                      3,587.52
+   04 July 25  Withdrawal St. John          CPT                             300 3,287.52
+  04 July 25   Hotel                        DEB                             87.60  3,199.92
+   06 July 25  Streaming Subscription       DD                              12.99  3,186.93
+  06 July 25   Streaming Subscription       DD                              12.99  3,186.93
+
+
+
+
+  PayPal

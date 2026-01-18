@@ -1,0 +1,21 @@
+Remittance Advice
+Payment To       Date: 31/05/2021
+Sup1             Reference No: 2
+
+
+Bill Number    Bill Date         Due Date      Original Amount       Balance    Payment
+Bill           31/05/2021        31/05/2021                 1000.00  1000.00    1000.00
+
+Memo:                                          SubTotal:                      R1,000.00
+                                               Credits Included:             R100.00
+                                               Total:                        R900.00
+
+Credits Summary
+
+Credit Number    Credit Date                   Original Amount    Balance    Payment
+Supplier Credit    31/05/2021                  100.00              100.00    100.00
+
+                                               Total:                        R100.00
+
+
+Signature:

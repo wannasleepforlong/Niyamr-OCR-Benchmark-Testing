@@ -1,0 +1,36 @@
+Your Company Inc.     Upload Logo
+1234 Company St
+Company Town, ST 12345
+
+
+
+                           FOOD RECEIPT
+
+Billed To
+Customer Name
+1234 Customer St,          Receipt #  0000457
+Customer Town, ST 12345    Receipt date  11-04-2025
+
+
+QTY Description               Unit Price              Amount
+2 Grilled chicken sandwich                      8.50  $17.00
+
+1 Caesar salad                                  7.00  $7.00
+3 Soft drinks                                   2.00  $6.00
+
+1 Chocolate cake slice                          5.50  $5.50
+                              Subtotal                $35.50
+                              Sales Tax (5%)          $1.78
+                              Total (USD)             $37.28
+
+
+
+
+
+
+
+Notes
+Thank you for your purchase! All sales are final after 30 days. Please retain this receipt for warranty or
+exchange purposes.
+
+For questions or support, contact us at support@example.com or (555) 987-6543.

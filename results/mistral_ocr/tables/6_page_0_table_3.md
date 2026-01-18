@@ -1,0 +1,3 @@
+|  AMOUNT | DESCRIPTION  |
+| --- | --- |
+|  6.00 | MONTHLY SERVICE CHARGE  |

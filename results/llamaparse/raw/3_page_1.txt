@@ -1,0 +1,264 @@
+TEXT:
+            SBI
+Account Name             :MrS. BADDU
+Address                  : V/P KALWABADA
+                         TEH-MAKRANA
+                         MAKRANA NAGAUR-341505
+
+Date                     Nagaur
+                          :4 Nov 2019
+Account Number            :00000061068722344
+Account Description       :REGULAR SB CHQ-INDIVIDUALS URAL-INR
+Branch                    :MAKRANA
+Drawing Power             :0.00
+Interest Rate(% p.a.)     :3.25
+MOD Balance               :0.00
+CIF No.                   :71104584150
+IFS Code                  :SBIN0031113
+MICR Code                 :341002005
+Nomination Registered     :No
+Balance as on 1 Sep 2019 :2,994.76
+
+Account Statement from 1 Sep 2019 to 4 Nov 2019
+
+Txn Date     Value       Description                   Ref No./Cheque    Debit       Credit      Balance
+                 Date                                  No.
+               1 Sep 20191 Sep 2019IBY TRANSFER-INB    MAB00033207679                5,000.00    7,994.76
+                          IMPS924416044700/97720435    8
+                          13/XX2811/IMPS Txn-          MAB00033207679
+               1 Sep 20191 Sep 2019BY TRANSFER-INB     MAC00033202020                2,000.00    9,994.76
+                          IMPS924416044725/97720435    6
+                          13/XX2811/IMPS Txn-          MAC00033202020
+
+2 Sep 20192 Sep 2019BY TRANSFER-                       TRANSFER                      23,850.00  33,844.76
+                          NEFT*RBISOGORJEP*RBI246 FROM
+                          1906242380*TREASURY          3199417044302
+                          OFFICE-
+             6 Sep 20196 Sep 2019by debit card-OTHPG                     2,000.00    31,844.76
+                          92401104796ONE97
+                          COMMUNICATIONS LNOIDA-
+             6 Sep 20196 Sep 2019by debit card-OTHPG                     2,000.00    29,844.76
+                          924901105800ONE97
+                          COMMUNICATIONS LNOIDA-
+             6 Sep 20196 Sep 2019by debit card-OTHPG                     2,000.00               27,844.76
+                          924902107893ONE97
+                          COMMUNICATIONS LNOIDA-
+             6 Sep 2019 6 Sep 2019by debit card-OTHPG                    2,000.00               25,844.76
+                          924902129961ONE97
+                          COMMUNICATIONS LNOIDA-
+             6 Sep 20196 Sep 2019by debit card-OTHPG                     2,000.00               23,844.76
+                          924902133080ONE7
+                          COMMUNICATIONS LNOIDA-
+             6 Sep 2019 6 Sep 2019by debit card-SBIPG                    110.00                 23,734.76
+                          QT7949528859EMITRA
+                          MUMBAI-
+               9 Sep 20199 Sep 2019BY TRANSFER-INB     MAB00033677292                340.00     24,074.76
+                          IMPS925219679279/82337779    4
+                          68/XX7968/-                  MAB00033677292
+12 01             12 SepATM WDL-ATM CASH 4070          4                 4,000.00               20,074.76
+       21 Sep            2019LATM        PHULERA-      TRANSFER
+         2019     21 SepBY TRANSFER-                                                 15,000.00  35,074.76
+                         2019UP/CR/926435090102/SUNIL  FROM
+                          B/SBIN/8233777968/NA-        5099195162098
+
+MARKDOWN:
+
+SBI
+
+<table>
+  <thead>
+    <tr>
+        <th>Field</th>
+        <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Account Name</td>
+<td>:Mrs. BADDU .</td>
+    </tr>
+<tr>
+        <td>Address</td>
+<td>: V/P KALWABADA\nTEH-MAKRANA\nMAKRANA NAGAUR-341505\nNagaur</td>
+    </tr>
+<tr>
+        <td>Date</td>
+<td>:4 Nov 2019</td>
+    </tr>
+<tr>
+        <td>Account Number</td>
+<td>:00000061068722344</td>
+    </tr>
+<tr>
+        <td>Account Description</td>
+<td>:REGULAR SB CHQ-INDIVIDUALS RURAL-INR</td>
+    </tr>
+<tr>
+        <td>Branch</td>
+<td>:MAKRANA</td>
+    </tr>
+<tr>
+        <td>Drawing Power</td>
+<td>:0.00</td>
+    </tr>
+<tr>
+        <td>Interest Rate(% p.a.)</td>
+<td>:3.25</td>
+    </tr>
+<tr>
+        <td>MOD Balance</td>
+<td>:0.00</td>
+    </tr>
+<tr>
+        <td>CIF No.</td>
+<td>:71104584150</td>
+    </tr>
+<tr>
+        <td>IFS Code</td>
+<td>:SBIN0031113</td>
+    </tr>
+<tr>
+        <td>MICR Code</td>
+<td>:341002005</td>
+    </tr>
+<tr>
+        <td>Nomination Registered</td>
+<td>:No</td>
+    </tr>
+<tr>
+        <td>Balance as on 1 Sep 2019</td>
+<td>:2,994.76</td>
+    </tr>
+  </tbody>
+</table>
+
+# Account Statement from 1 Sep 2019 to 4 Nov 2019
+
+<table>
+  <thead>
+    <tr>
+        <th>Txn Date</th>
+        <th>Value Date</th>
+        <th>Description</th>
+        <th>Ref No./Cheque No.</th>
+        <th>Debit</th>
+        <th>Credit</th>
+        <th>Balance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>1 Sep 2019</td>
+<td>1 Sep 2019</td>
+<td>BY TRANSFER-INB IMPS924416044700/9772043513/XX2811/IMPS Txn-</td>
+<td>MAB000332076798\nMAB000332076798</td>
+<td></td>
+<td>5,000.00</td>
+<td>7,994.76</td>
+    </tr>
+<tr>
+        <td>1 Sep 2019</td>
+<td>1 Sep 2019</td>
+<td>BY TRANSFER-INB IMPS924416044725/9772043513/XX2811/IMPS Txn-</td>
+<td>MAC000332020206\nMAC000332020206</td>
+<td></td>
+<td>2,000.00</td>
+<td>9,994.76</td>
+    </tr>
+<tr>
+        <td>2 Sep 2019</td>
+<td>2 Sep 2019</td>
+<td>BY TRANSFER-NEFT*RBIS0GORJEP*RBI2461906242380*TREASURY OFFICE-</td>
+<td>TRANSFER FROM 3199417044302</td>
+<td></td>
+<td>23,850.00</td>
+<td>33,844.76</td>
+    </tr>
+<tr>
+        <td>6 Sep 2019</td>
+<td>6 Sep 2019</td>
+<td>by debit card-OTHPG 924901104796ONE97 COMMUNICATIONS LNOIDA-</td>
+<td></td>
+<td>2,000.00</td>
+<td></td>
+<td>31,844.76</td>
+    </tr>
+<tr>
+        <td>6 Sep 2019</td>
+<td>6 Sep 2019</td>
+<td>by debit card-OTHPG 924901105800ONE97 COMMUNICATIONS LNOIDA-</td>
+<td></td>
+<td>2,000.00</td>
+<td></td>
+<td>29,844.76</td>
+    </tr>
+<tr>
+        <td>6 Sep 2019</td>
+<td>6 Sep 2019</td>
+<td>by debit card-OTHPG 924902107893ONE97 COMMUNICATIONS LNOIDA-</td>
+<td></td>
+<td>2,000.00</td>
+<td></td>
+<td>27,844.76</td>
+    </tr>
+<tr>
+        <td>6 Sep 2019</td>
+<td>6 Sep 2019</td>
+<td>by debit card-OTHPG 924902129961ONE97 COMMUNICATIONS LNOIDA-</td>
+<td></td>
+<td>2,000.00</td>
+<td></td>
+<td>25,844.76</td>
+    </tr>
+<tr>
+        <td>6 Sep 2019</td>
+<td>6 Sep 2019</td>
+<td>by debit card-OTHPG 924902133080ONE97 COMMUNICATIONS LNOIDA-</td>
+<td></td>
+<td>2,000.00</td>
+<td></td>
+<td>23,844.76</td>
+    </tr>
+<tr>
+        <td>6 Sep 2019</td>
+<td>6 Sep 2019</td>
+<td>by debit card-SBIPG QT7949528859EMITRA MUMBAI-</td>
+<td></td>
+<td>110.00</td>
+<td></td>
+<td>23,734.76</td>
+    </tr>
+<tr>
+        <td>9 Sep 2019</td>
+<td>9 Sep 2019</td>
+<td>BY TRANSFER-INB IMPS925219679279/8233777968/XX7968/-</td>
+<td>MAB000336772924\nMAB000336772924</td>
+<td></td>
+<td>340.00</td>
+<td>24,074.76</td>
+    </tr>
+<tr>
+        <td>12 Sep 2019</td>
+<td>12 Sep 2019</td>
+<td>ATM WDL-ATM CASH 4070 BLA ATM PHULERA-</td>
+<td></td>
+<td>4,000.00</td>
+<td></td>
+<td>20,074.76</td>
+    </tr>
+<tr>
+        <td>21 Sep 2019</td>
+<td>21 Sep 2019</td>
+<td>BY TRANSFER-UPI/CR/926435090102/SUNIL B/SBIN/8233777968/NA-</td>
+<td>TRANSFER FROM 5099195162098</td>
+<td></td>
+<td>15,000.00</td>
+<td>35,074.76</td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+STRUCTURED DATA:
+None

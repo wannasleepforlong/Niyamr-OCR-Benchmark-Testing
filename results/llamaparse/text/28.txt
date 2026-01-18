@@ -1,0 +1,38 @@
+                     Steve Y. James
+    YOUR LOGO    2089 Rosewood Lane
+New York, NY 10031
+    steve@mail.com
+
+
+
+
+
+    Billed To           INVOICE
+    ABC Company
+    3868 Ashton Lane    Invoice No. 1234567
+    Austin, TX 78702
+    billing@adc.com     Date: May 25, 2023
+    +908765283          Due date: April 1, 2023
+
+
+
+
+    SERVICE                    HOURS     RATE      TOTAL
+
+    Created mockups            8         $22    $176
+
+    Edited mockups             5                   $110
+    Started building prototypes
+
+    Finalized prototypes       8                   $176
+
+    Built brand assets         4                   $88
+
+                                         TOTAL     $550
+
+
+
+
+
+    THANKS FOR    www.yourwebsite.com
+    YOUR BUSINESS!

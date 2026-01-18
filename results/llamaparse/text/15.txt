@@ -1,0 +1,39 @@
+FINANCE BANK
+0987 Second Street, Austin, TX 12345-6789
+1-000-222-3456
+
+Photography Business, LLC                 Account Name: Photography Business, LLC
+Mr. Bean Lasso                            Account Number: 0000000098765
+123 Abraham Street                        Account Type:      Checking
+Austin City, Tx 12345-6789                Statement Period: 06/01/2022 to 06/30/2022
+111-222-3333
+
+ACCOUNT SUMMARY                $34,572.23
+Balance on June 1:             $12,193.75
+Total money in:                $ 9,254.52
+Total money out:               $37,511.46
+Balance on June 30:
+
+DATE                       DESCRIPTION    WITHDRAWAL         DEPOSIT        BALANCE
+          Previous Balance                                                 34,572.23
+06/01     Rent Bill                                670.00                  33,902.23
+06/03     Check No. 3456                                     740.00        34,642.23
+          Payment from Nala Spencer
+06/08     Electric Bill                   347.85                           34,294.38
+06/13     Phone Bill                                75.45                  34,218.93
+06/15     Deposit                                            7,245.00      41,463.93
+06/18     Debit Transaction                        339.96                  41,123.97
+          Photography Tools Warehouse
+06/24     Deposit                                            3,255.00      44,378.97
+06/25     Internet Bill                             88.88                  44,290.09
+06/28     Check No. 0231                                     935.00        45,225.09
+          Payment from Kyubi Tayler
+06/29     Payroll Run                     6,493.65                         38,731.44
+06/30     Debit Transaction               1,234.98                         37,496.46
+          Picture Perfect Equipments
+06/30     Interest Earned                                            18.75 37,515.21
+06/30     Withholding Tax                 3.75                             37,511.46
+          Ending Balance                                                   37,511.46
+
+                                          FINANCE
+                                          STRATEGISTS

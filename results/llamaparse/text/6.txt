@@ -1,0 +1,44 @@
+BANK STATEMENT TEMPLATE
+
+
+
+1 THIS FIRST BANK
+                             First Choice Account
+MANDARIN BRANCH
+4444 THIS STREET
+ANYTOWN, STATE 00000-0000
+
+CUSTOMER SERVICE 24 HOURS A DAY, 888-000-0000
+
+                                                    ACCOUNT
+JOHN O. CUSTOMER                                  12345-678910
+1234 MAIN STREET                                STATEMENT PERIOD
+ANYTOWN, STATE 00000-0000                     1-1-2000 TO 2-1-2000
+
+                        THANK YOU FOR BANKING WITH THISFIRST
+SUMMARY OF YOUR ACCOUNTS
+                     CHECKING                               SAVINGS
+BEGINNING BALANCE                     500.000
+DEPOSITS                               538.68
+WITHDRAWALS                            629.73
+SERVICE CHARGES/FEES                     6.00
+ENDING BALANCE                         794.57
+MIN BAL ON 2-1-00                       54.87
+
+CHECKING ACTIVITY
+DEPOSITS                               AMOUNT     DESCRIPTION
+POSTED
+1-05                                   230.66       DEPOSIT
+1-15                                   765.50       DEPOSIT
+
+WITHDRAWALS                                          AMOUNT
+CKNO                                     PAID
+106                                      1-16        632.75
+107                                      1-24        35.98
+108                                      1-26        72.43
+POSTED                                 AMOUNT     DESCRIPTION
+1-21                             40.00           ATM WITHDRAWAL
+1-22                                    20.00    ATM WITHDRAWAL
+CHECKING SERVICES CHARGE AND FEE SUMMARY
+AMOUNT                           DESCRIPTION
+6.00                             MONTHLY SERVICE CHARGE

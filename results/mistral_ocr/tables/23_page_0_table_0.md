@@ -1,0 +1,10 @@
+|  1 ITALIAN STEAK & FRIES | 36.00  |
+| --- | --- |
+|  1 BEEF SALAD | 29.50  |
+|  1 CHICKEN SALAD | 28.50  |
+|  1 BEEF | 38.50  |
+|  2 SCRAMBLED EGGS | 13.50  |
+|  2 SOUP | 17.50  |
+|  1 VANILLA & LEMON MARTINI | 18.50  |
+|  1 HOMEMADE LEMONADE | 6.75  |
+|  2 WATER | 3.75  |

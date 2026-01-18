@@ -1,0 +1,77 @@
+HDFC BANK
+We understand your world
+
+
+
+
+
+
+
+ Date                   Transaction    Chq/Ref. No         Value  Debit Amount Credit Amount Closing Balance
+
+09-Jun-2022             Description                     Date                        4,248.00
+               UPI-BHARGAB MUKHERJEE- 216036939101      09-Jun-2022                         654,516.88
+               7204030253@ybl-S
+ 09-Jun-2022 IMPS-216022720239-        216022720239     09-Jun-2022         3,682.00        658,198.88
+               AMITAYU BHATTACHARYA-
+10-Jun-2022 UPI-SAIF SHAHNAWAZ-        216139875314     10-Jun-2022        43,725.00        701, 923.88
+               9903770880@paytm-HDF
+ 10-Jun-2022 206103142079UII KINKAR    N161221994672820 10-Jun-2022     8,496.00            693,427.88
+               MUNIAN
+ 10-Jun-2022 206103139529UII           N161221994669664 10-Jun-2022      283.00             693,144.88
+               NANDINI MUKHERJEE
+ 10-Jun-2022 206103151339UII SANDIP    N161221994669718 10-Jun-2022     2,832.00            690,312.88
+               PAL
+ 10-Jun-2022 206103137515UII BHARGAB N161221994672849   10-Jun-2022     1,416.00            688,896.88
+               MUKHERJEE
+ 10-Jun-2022 206103146077UII           N161221994672864 10-Jun-2022    2,832.00             686,064.88
+               ASAMANJA HAJRA
+ 10-Jun-2022 206103155199UII           N161221994664367 10-Jun-2022     1,416.00            684,648.88
+               PRASENJIT SENGUPTA
+ 10-Jun-2022 CHAUDHURI                 N161221994672897 10-Jun-2022     1,416.00            683,232.88
+
+ 10-Jun-2022 206103159822UII           N161221994664466 10-Jun-2022     5,664.00            677,568.88
+               AMBARNATH CHAKRAVARTY
+ 10-Jun-2022 206103158872UII           N161221994672918 10-Jun-2022      354.00             677,214.88
+               RABINDRA NATH DAS
+ 10-Jun-2022 206103143901UII           N161221994669950 10-Jun-2022      708.00             676,506.88
+               TAMONASH MONDAL
+ 10-Jun-2022 206103141337UII     SUJOY N161221994670008 10-Jun-2022      566.00             675,940.88
+               DATTA
+ 10-Jun-2022 206103138271UII           N161221994665070 10-Jun-2022      850.00             675,090.88
+               AMITAYU BHATTACHARYA
+ 10-Jun-2022 CHQ DEP MICR CLG          000000100495     13-Jun-2022         3,682.00        678,772.88
+               KOLKATA- MICR 8 CLEAR
+ 10-Jun-2022 CHQ DEP MICR CLG          000000049586     13-Jun-2022         4,720.00        683,492.88
+               KOLKATA - MICR 8 CLEAR
+11-Jun-2022 NEFT Cr-UTIB0001356-       AXIC221623028374 11-Jun-2022        15,741.00        699,233.88
+               BLUEBELLS MEDICARE
+ 11-Jun-2022 NEFT Cr-UTIB0000775-      AXIR221623054472 11-Jun-2022         7,552.00        706,785.88
+               MOUPIA CHAKRABORTY-
+ 11-Jun-2022 IMPS-216218967389-        216218967389     11-Jun-2022        21,712.00        728,497.88
+               PRADIP KUMAR CHAKRAB-
+ 12-Jun-2022 UPI-DEBKRIPA BANERJEE-    216311324558     12-Jun-2022        11,328.00        739,825.88
+               9831141580@upi-PU
+ 12-Jun-2022 IMPS-216320055751-        216320055751     12-Jun-2022        11,328.00        751,153.88
+               PRAMODSHALIGRAMINGAL-
+ 12-Jun-2022 NEFT Cr-SBIN0002043-      SBIN522163354052 12-Jun-2022        12,744.00        763,897.88
+               ANIRBAN MUKHERJEE-U
+ 12-Jun-2022 NEFT Cr-UTIB0000026-      AXMB221633383104 12-Jun-2022        10,384.00        774,281.88
+               SOUMIK DASGUPTA-Uni
+
+
+
+
+
+
+
+
+
+
+HDFC BANK LIMITED
+*Closing Balance includes funds earmarked for hold and uncleared funds.
+Contents of this statement will be considered correct if no error is reported within 30 days of receipt of statement.
+HDFC Bank Service Tax Registration Number: M-IV/ST/BANK & OTHER SERVICES /20/2001
+Registered Office Address: HDFc Bank House, Senapati Bapat Marg, Lower Parel, Mumbai 400o13.
+
+19-Dec-2022 12:23:28                                                   Page 6 of 16

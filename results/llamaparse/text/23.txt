@@ -1,0 +1,35 @@
+ GO.RESTAURANT
+ FOODS & DRINKS
+
+TYPE:TABLE                  TABLEMO.: 8V
+
+BILL NUMBER:0075
+25AUG2018 13:45:04            3077/0075
+
+ 1 ITALIAN STEAK & FRIES      36.00
+ 1 BEEF SALAD                 29.50
+ 1 CHICKEN SALAD              28.50
+ 1 BEEF                       38.50
+ 2 SCRAMBLED EGGS             13.50
+ 2 SOUP                       17.50
+ 1 VANILLA & LEMON MARTINI    18.50
+ 1 HOMEMADE LEMONADE          6.75
+ 2 WATER                       3.75
+
+SUB TOTAL                    227.75
+TAX                           15.00
+
+
+TIP    0
+TOTAL  242.75
+
+
+1.VISA/453575XXXXXX3565 / XXX S A: 342654
+SAPP. 4535XX    25/09 15:03
+
+
+
+SIGNATURE
+
+
+THANK YOU FOR DINNER WITH US

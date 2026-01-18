@@ -1,0 +1,32 @@
+                                                          docubee
+A Company With A Clever Name    Commercial Invoice
+mcornejo@accusoft.com           P.O. # 123456789
+1234 An Address St. Tampa FL
+
+BILL TO                                                  PREPARED DATE
+John Smith                                      November 23, 2023
+mcornejo@accusoft.com                                    DUE DATE
+1234 Another Rd., Tamp FL                       November 30, 2023
+
+ITEM                                 QTY        PRICE    TOTAL
+Nails                           1000  .01       10.00
+Caulk                           5     1.25      6.25
+Frame                           2     12.00     24.00
+
+
+
+
+
+
+
+Notes:                    Subtotal:         40.25
+Payment upon delivery     Discount:         2.05
+                          Sales Tax:
+                          Other Cost(s):    42.30
+                          Total:
+
+
+AGREED AND ACCEPTED:
+
+John Smith          John Smith    November 2, 2823
+Name                Title         Date

@@ -1,0 +1,42 @@
+                                          AB Bank                                                          Account Statement
+                                                                                                                                      BRANCH          NARAYANGONJ BRANCH
+ AXIS BANK                                                                                                                         TELEPHONE          9560312-6
+                                                                                                                                  TXN FROM DATE       01-Jan-2023
+                                                                                                                                    TXN TO DATE       17-Dec-2023
+                                                                                                                                   ACCOUNT TYPE       AB STUDENT ACCOUNT
+ PROVISIONAL STATEMENT OF HOME LOAN FOR CLAIMING DEDUCTIONS UNDER SECTION                                                          ACCOUNT NO         4008624987308
+                                                                                                                                       CURRENCY       BANGLADESH TAKA
+ 80(C) AND 24(b) OF THE INCOME TAX ACT, 1961 FOR THE PERIOD FROM 01/04/2021 TO 31/03/2022                                                      PAGE                      1 of 6
+
+                                          Agreement Number:                        Date:                                 / for the Period: 01-Jan-2023 To 17-Dec-2023    Date:17-Dec-2023
+ PHR000803418641                          PHR000803418641                          12 January, 2022
+
+TRANSACTION DETAIL
+  DATE     DESCRIPTION                                                                               Giro Direct Credit From Grzegorz Labas                              29.00       335.52
+
+ 11/29      Beginning Balance                                                                         Ref: Food
+           Quickpay With Zelle Payment From Karyna Zagruzna 8908395256                      9 Jan                                                    12.94                           322.58
+ 11/29     Quickpay With Zelle Payment From Karyna Zagruzna 8906359185                                Card Payment to Amznmktplace
+ 11/29     Card Purchase       11/27 Uber Technologies Inc 866-576-1039 CA Card                       On 08 Jan
+ 11/29     856                                                                                        Card Payment to Amznmktplace                   14.44                           308.14
+           Card Purchase       11/27 Uber Technologies Inc 866-576-1039 CA Card
+           856                                                                                        On 06 Jan
+
+                                                                                                      Card Payment to Amznmktplace                   49.95                           258.19
+
+Account Activity Details - continued                                                                       Balance ($s)  Charges For The             0.66                            257.53
+Date        Description                   Cheques & Debits ($)        Deposits & Credits ($)                             ov /12 Dec
+23 Feb      VSA DEP11153038                                                           268.40         Date  Details                             Debit €                   Credit € Balance €
+            BR TO BR - Debit Memo 0498                         59.55
+            EDC BCAP fees up to Jan 2022
+            VSA FEE11187044                                    0.04                                  3 Oct 2018 BALANCE FORWARD                                                   1296.11
+            MC FEE 11153038                                    3.54                                        EMS699100303304502                                            252.00
+
+24 Feb      VSA FEE11153038                                    5.26                     2.83               IE18100358216939
+            VSA DEP11187044                                                            81.42               *INET VIV AND ZORA                                     1477.84
+            VSA DEP11153038                                                                                D/D Medecins Sans                                        10.00
+                                                                                                           GTSSDDM 182710TXL
+                                                                                                           D/D Padraig Thornt                         60.26                       0.01
+                                                                                                           GTSSDDM 1827506WA
+                                                                                                     4 Oct 2018
+                                                                                                           AIRBNB UK                                                     38.52
